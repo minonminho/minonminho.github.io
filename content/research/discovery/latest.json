@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:58:46.888799+00:00",
+  "generatedAt": "2026-11-29T01:41:52.883461+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -60,7 +60,7 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 265,
+          "engagement": 267,
           "url": "https://news.ycombinator.com/item?id=50651863"
         }
       ],
@@ -74,11 +74,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 128,
+          "engagement": 135,
           "url": "https://huggingface.co/papers/2611.34051"
         }
       ],
-      "attentionScore": 26.31,
+      "attentionScore": 26.62,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34051"
     },
@@ -88,11 +88,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 104,
+          "engagement": 114,
           "url": "https://huggingface.co/papers/2611.34232"
         }
       ],
-      "attentionScore": 25.2,
+      "attentionScore": 25.68,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34232"
     },
@@ -130,11 +130,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 81,
+          "engagement": 83,
           "url": "https://huggingface.co/papers/2611.34575"
         }
       ],
-      "attentionScore": 24.0,
+      "attentionScore": 24.11,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34575"
     },
@@ -158,11 +158,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 74,
+          "engagement": 76,
           "url": "https://huggingface.co/papers/2611.34923"
         }
       ],
-      "attentionScore": 23.6,
+      "attentionScore": 23.72,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34923"
     },
@@ -200,13 +200,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 59,
+          "engagement": 63,
           "url": "https://huggingface.co/papers/2611.34813"
+        }
+      ],
+      "attentionScore": 22.94,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34813"
+    },
+    {
+      "arxivId": "2611.31619",
+      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 59,
+          "url": "https://huggingface.co/papers/2611.31619"
         }
       ],
       "attentionScore": 22.68,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34813"
+      "originalPaper": "https://arxiv.org/abs/2611.31619"
     },
     {
       "arxivId": "2611.34237",
@@ -223,30 +237,16 @@
       "originalPaper": "https://arxiv.org/abs/2611.34237"
     },
     {
-      "arxivId": "2611.31619",
-      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 57,
-          "url": "https://huggingface.co/papers/2611.31619"
-        }
-      ],
-      "attentionScore": 22.55,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.31619"
-    },
-    {
       "arxivId": "2611.31358",
       "title": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 55,
+          "engagement": 56,
           "url": "https://huggingface.co/papers/2611.31358"
         }
       ],
-      "attentionScore": 22.42,
+      "attentionScore": 22.48,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.31358"
     },
@@ -256,11 +256,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 46,
+          "engagement": 47,
           "url": "https://huggingface.co/papers/2611.34941"
         }
       ],
-      "attentionScore": 21.78,
+      "attentionScore": 21.86,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34941"
     },
@@ -284,13 +284,37 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 36,
+          "engagement": 37,
           "url": "https://huggingface.co/papers/2611.34457"
         }
       ],
-      "attentionScore": 21.0,
+      "attentionScore": 21.08,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34457"
+    },
+    {
+      "arxivId": "2611.26216",
+      "title": "Frontier models need only one text to unmask its human or AI author",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 6,
+          "url": "https://news.ycombinator.com/item?id=50674338"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50619121"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50608919"
+        }
+      ],
+      "attentionScore": 20.91,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.26216"
     },
     {
       "arxivId": "2611.28732",
@@ -312,13 +336,27 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 31,
+          "engagement": 32,
           "url": "https://news.ycombinator.com/item?id=50621638"
         }
       ],
-      "attentionScore": 20.57,
+      "attentionScore": 20.66,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2605.15257"
+    },
+    {
+      "arxivId": "2611.34290",
+      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 28,
+          "url": "https://huggingface.co/papers/2611.34290"
+        }
+      ],
+      "attentionScore": 20.29,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34290"
     },
     {
       "arxivId": "2611.34420",
@@ -335,20 +373,6 @@
       "originalPaper": "https://arxiv.org/abs/2611.34420"
     },
     {
-      "arxivId": "2611.34290",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 27,
-          "url": "https://huggingface.co/papers/2611.34290"
-        }
-      ],
-      "attentionScore": 20.2,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34290"
-    },
-    {
       "arxivId": "2611.31237",
       "title": "Let Vision-Language Models Generate Images through Their Representations",
       "signals": [
@@ -363,18 +387,60 @@
       "originalPaper": "https://arxiv.org/abs/2611.31237"
     },
     {
+      "arxivId": "2611.34907",
+      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 26,
+          "url": "https://huggingface.co/papers/2611.34907"
+        }
+      ],
+      "attentionScore": 20.1,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34907"
+    },
+    {
       "arxivId": "2611.34852",
       "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 24,
+          "engagement": 25,
           "url": "https://huggingface.co/papers/2611.34852"
         }
       ],
-      "attentionScore": 19.9,
+      "attentionScore": 20.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34852"
+    },
+    {
+      "arxivId": "2611.34811",
+      "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 23,
+          "url": "https://huggingface.co/papers/2611.34811"
+        }
+      ],
+      "attentionScore": 19.8,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34811"
+    },
+    {
+      "arxivId": "2611.34693",
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 22,
+          "url": "https://huggingface.co/papers/2611.34693"
+        }
+      ],
+      "attentionScore": 19.69,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34693"
     },
     {
       "arxivId": "2611.33457",
@@ -389,62 +455,6 @@
       "attentionScore": 19.69,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.33457"
-    },
-    {
-      "arxivId": "2611.34811",
-      "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 22,
-          "url": "https://huggingface.co/papers/2611.34811"
-        }
-      ],
-      "attentionScore": 19.69,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34811"
-    },
-    {
-      "arxivId": "2611.32649",
-      "title": "ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 21,
-          "url": "https://huggingface.co/papers/2611.32649"
-        }
-      ],
-      "attentionScore": 19.58,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.32649"
-    },
-    {
-      "arxivId": "2611.34466",
-      "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 20,
-          "url": "https://huggingface.co/papers/2611.34466"
-        }
-      ],
-      "attentionScore": 19.47,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34466"
-    },
-    {
-      "arxivId": "2611.34929",
-      "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 20,
-          "url": "https://huggingface.co/papers/2611.34929"
-        }
-      ],
-      "attentionScore": 19.47,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34929"
     }
   ]
 }
