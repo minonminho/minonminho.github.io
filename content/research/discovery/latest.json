@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:41:52.883461+00:00",
+  "generatedAt": "2026-11-30T02:15:51.656946+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 60
+      "items": 64
     },
     "reddit": {
       "state": "unavailable",
@@ -22,7 +22,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 4,
+          "engagement": 6,
           "url": "https://huggingface.co/papers/2611.30483"
         },
         {
@@ -31,7 +31,7 @@
           "url": "https://news.ycombinator.com/item?id=50628747"
         }
       ],
-      "attentionScore": 33.0,
+      "attentionScore": 33.45,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2611.30483"
     },
@@ -41,7 +41,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 3,
+          "engagement": 5,
           "url": "https://huggingface.co/papers/2611.30017"
         },
         {
@@ -50,7 +50,7 @@
           "url": "https://news.ycombinator.com/item?id=50648729"
         }
       ],
-      "attentionScore": 32.73,
+      "attentionScore": 33.24,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2611.30017"
     },
@@ -60,7 +60,7 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 267,
+          "engagement": 268,
           "url": "https://news.ycombinator.com/item?id=50651863"
         }
       ],
@@ -69,16 +69,44 @@
       "originalPaper": "https://arxiv.org/abs/2611.34924"
     },
     {
+      "arxivId": "2609.37693",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 233,
+          "url": "https://news.ycombinator.com/item?id=50685643"
+        }
+      ],
+      "attentionScore": 30.26,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2609.37693"
+    },
+    {
+      "arxivId": "2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 195,
+          "url": "https://news.ycombinator.com/item?id=50689903"
+        }
+      ],
+      "attentionScore": 28.96,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.27425"
+    },
+    {
       "arxivId": "2611.34051",
       "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 135,
+          "engagement": 140,
           "url": "https://huggingface.co/papers/2611.34051"
         }
       ],
-      "attentionScore": 26.62,
+      "attentionScore": 26.83,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34051"
     },
@@ -88,11 +116,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 114,
+          "engagement": 116,
           "url": "https://huggingface.co/papers/2611.34232"
         }
       ],
-      "attentionScore": 25.68,
+      "attentionScore": 25.77,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34232"
     },
@@ -111,32 +139,32 @@
       "originalPaper": "https://arxiv.org/abs/2611.30835"
     },
     {
-      "arxivId": "2606.14068",
-      "title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 95,
-          "url": "https://news.ycombinator.com/item?id=50597743"
-        }
-      ],
-      "attentionScore": 24.75,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2606.14068"
-    },
-    {
       "arxivId": "2611.34575",
       "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 83,
+          "engagement": 86,
           "url": "https://huggingface.co/papers/2611.34575"
+        }
+      ],
+      "attentionScore": 24.27,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34575"
+    },
+    {
+      "arxivId": "2611.34923",
+      "title": "Mixture-of-Loops Transformer",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 83,
+          "url": "https://huggingface.co/papers/2611.34923"
         }
       ],
       "attentionScore": 24.11,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34575"
+      "originalPaper": "https://arxiv.org/abs/2611.34923"
     },
     {
       "arxivId": "2611.31286",
@@ -153,32 +181,32 @@
       "originalPaper": "https://arxiv.org/abs/2611.31286"
     },
     {
-      "arxivId": "2611.34923",
-      "title": "Mixture-of-Loops Transformer",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 76,
-          "url": "https://huggingface.co/papers/2611.34923"
-        }
-      ],
-      "attentionScore": 23.72,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34923"
-    },
-    {
       "arxivId": "2611.30844",
       "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 73,
+          "engagement": 76,
           "url": "https://huggingface.co/papers/2611.30844"
+        }
+      ],
+      "attentionScore": 23.72,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.30844"
+    },
+    {
+      "arxivId": "2611.00301",
+      "title": "The Rise of Low Precision Floating Point",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 73,
+          "url": "https://news.ycombinator.com/item?id=50636799"
         }
       ],
       "attentionScore": 23.54,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.30844"
+      "originalPaper": "https://arxiv.org/abs/2611.00301"
     },
     {
       "arxivId": "2602.20031",
@@ -200,11 +228,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 63,
+          "engagement": 71,
           "url": "https://huggingface.co/papers/2611.34813"
         }
       ],
-      "attentionScore": 22.94,
+      "attentionScore": 23.43,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34813"
     },
@@ -214,11 +242,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 59,
+          "engagement": 60,
           "url": "https://huggingface.co/papers/2611.31619"
         }
       ],
-      "attentionScore": 22.68,
+      "attentionScore": 22.75,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.31619"
     },
@@ -228,11 +256,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 58,
+          "engagement": 60,
           "url": "https://huggingface.co/papers/2611.34237"
         }
       ],
-      "attentionScore": 22.62,
+      "attentionScore": 22.75,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34237"
     },
@@ -256,11 +284,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 47,
+          "engagement": 49,
           "url": "https://huggingface.co/papers/2611.34941"
         }
       ],
-      "attentionScore": 21.86,
+      "attentionScore": 22.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34941"
     },
@@ -270,11 +298,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 43,
+          "engagement": 44,
           "url": "https://huggingface.co/papers/2611.33144"
         }
       ],
-      "attentionScore": 21.56,
+      "attentionScore": 21.63,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.33144"
     },
@@ -291,6 +319,20 @@
       "attentionScore": 21.08,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34457"
+    },
+    {
+      "arxivId": "2611.28732",
+      "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 35,
+          "url": "https://huggingface.co/papers/2611.28732"
+        }
+      ],
+      "attentionScore": 20.92,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.28732"
     },
     {
       "arxivId": "2611.26216",
@@ -317,20 +359,6 @@
       "originalPaper": "https://arxiv.org/abs/2611.26216"
     },
     {
-      "arxivId": "2611.28732",
-      "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 34,
-          "url": "https://huggingface.co/papers/2611.28732"
-        }
-      ],
-      "attentionScore": 20.83,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.28732"
-    },
-    {
       "arxivId": "2605.15257",
       "title": "Training on Documents About Monitoring Leads to Cot Obfuscation",
       "signals": [
@@ -345,32 +373,65 @@
       "originalPaper": "https://arxiv.org/abs/2605.15257"
     },
     {
-      "arxivId": "2611.34290",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 28,
-          "url": "https://huggingface.co/papers/2611.34290"
-        }
-      ],
-      "attentionScore": 20.29,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34290"
-    },
-    {
       "arxivId": "2611.34420",
       "title": "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 28,
+          "engagement": 30,
           "url": "https://huggingface.co/papers/2611.34420"
+        }
+      ],
+      "attentionScore": 20.48,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34420"
+    },
+    {
+      "arxivId": "2611.34290",
+      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 29,
+          "url": "https://huggingface.co/papers/2611.34290"
+        }
+      ],
+      "attentionScore": 20.39,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.34290"
+    },
+    {
+      "arxivId": "2611.33896",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50694426"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 13,
+          "url": "https://news.ycombinator.com/item?id=50657370"
+        }
+      ],
+      "attentionScore": 20.34,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.33896"
+    },
+    {
+      "arxivId": "2611.34852",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 28,
+          "url": "https://huggingface.co/papers/2611.34852"
         }
       ],
       "attentionScore": 20.29,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34420"
+      "originalPaper": "https://arxiv.org/abs/2611.34852"
     },
     {
       "arxivId": "2611.31237",
@@ -399,62 +460,6 @@
       "attentionScore": 20.1,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34907"
-    },
-    {
-      "arxivId": "2611.34852",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 25,
-          "url": "https://huggingface.co/papers/2611.34852"
-        }
-      ],
-      "attentionScore": 20.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34852"
-    },
-    {
-      "arxivId": "2611.34811",
-      "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2611.34811"
-        }
-      ],
-      "attentionScore": 19.8,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34811"
-    },
-    {
-      "arxivId": "2611.34693",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 22,
-          "url": "https://huggingface.co/papers/2611.34693"
-        }
-      ],
-      "attentionScore": 19.69,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34693"
-    },
-    {
-      "arxivId": "2611.33457",
-      "title": "Playfulness as Feedback for Agentic Game Development",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 22,
-          "url": "https://huggingface.co/papers/2611.33457"
-        }
-      ],
-      "attentionScore": 19.69,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.33457"
     }
   ]
 }
