@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:27:08.757770+00:00",
+  "generatedAt": "2026-12-05T02:41:43.039889+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 76
+      "items": 83
     },
     "reddit": {
       "state": "unavailable",
@@ -17,12 +17,31 @@
   },
   "candidates": [
     {
+      "arxivId": "2612.03907",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 115,
+          "url": "https://huggingface.co/papers/2612.03907"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50765898"
+        }
+      ],
+      "attentionScore": 42.46,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.03907"
+    },
+    {
       "arxivId": "2612.03329",
       "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 28,
+          "engagement": 30,
           "url": "https://huggingface.co/papers/2612.03329"
         },
         {
@@ -31,28 +50,28 @@
           "url": "https://news.ycombinator.com/item?id=50754201"
         }
       ],
-      "attentionScore": 36.71,
+      "attentionScore": 36.89,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.03329"
     },
     {
-      "arxivId": "2612.04257",
-      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "arxivId": "2612.05654",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 8,
-          "url": "https://huggingface.co/papers/2612.04257"
+          "engagement": 10,
+          "url": "https://huggingface.co/papers/2612.05654"
         },
         {
           "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50746001"
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50766254"
         }
       ],
-      "attentionScore": 34.56,
+      "attentionScore": 34.58,
       "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.04257"
+      "originalPaper": "https://arxiv.org/abs/2612.05654"
     },
     {
       "arxivId": "2611.41874",
@@ -72,6 +91,20 @@
       "attentionScore": 33.15,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2611.41874"
+    },
+    {
+      "arxivId": "2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 276,
+          "url": "https://huggingface.co/papers/2611.41659"
+        }
+      ],
+      "attentionScore": 30.81,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.41659"
     },
     {
       "arxivId": "2611.27425",
@@ -102,18 +135,18 @@
       "originalPaper": "https://arxiv.org/abs/2609.37693"
     },
     {
-      "arxivId": "2612.04362",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "arxivId": "2612.00725",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 241,
-          "url": "https://huggingface.co/papers/2612.04362"
+          "engagement": 233,
+          "url": "https://huggingface.co/papers/2612.00725"
         }
       ],
-      "attentionScore": 30.52,
+      "attentionScore": 30.26,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04362"
+      "originalPaper": "https://arxiv.org/abs/2612.00725"
     },
     {
       "arxivId": "2611.33896",
@@ -128,20 +161,6 @@
       "attentionScore": 26.49,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.33896"
-    },
-    {
-      "arxivId": "2611.41659",
-      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 123,
-          "url": "https://huggingface.co/papers/2611.41659"
-        }
-      ],
-      "attentionScore": 26.09,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.41659"
     },
     {
       "arxivId": "2612.01618",
@@ -163,55 +182,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 71,
+          "engagement": 86,
           "url": "https://huggingface.co/papers/2612.05086"
         }
       ],
-      "attentionScore": 23.43,
+      "attentionScore": 24.27,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05086"
-    },
-    {
-      "arxivId": "2612.04349",
-      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 70,
-          "url": "https://huggingface.co/papers/2612.04349"
-        }
-      ],
-      "attentionScore": 23.37,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04349"
-    },
-    {
-      "arxivId": "2612.00725",
-      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 61,
-          "url": "https://huggingface.co/papers/2612.00725"
-        }
-      ],
-      "attentionScore": 22.81,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.00725"
-    },
-    {
-      "arxivId": "2612.03907",
-      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 58,
-          "url": "https://huggingface.co/papers/2612.03907"
-        }
-      ],
-      "attentionScore": 22.62,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03907"
     },
     {
       "arxivId": "2612.06322",
@@ -219,27 +196,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 48,
+          "engagement": 69,
           "url": "https://huggingface.co/papers/2612.06322"
         }
       ],
-      "attentionScore": 21.93,
+      "attentionScore": 23.31,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.06322"
-    },
-    {
-      "arxivId": "2612.04359",
-      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 44,
-          "url": "https://huggingface.co/papers/2612.04359"
-        }
-      ],
-      "attentionScore": 21.63,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04359"
     },
     {
       "arxivId": "2612.02018",
@@ -247,13 +210,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 41,
+          "engagement": 43,
           "url": "https://huggingface.co/papers/2612.02018"
         }
       ],
-      "attentionScore": 21.4,
+      "attentionScore": 21.56,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.02018"
+    },
+    {
+      "arxivId": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 40,
+          "url": "https://huggingface.co/papers/2612.05524"
+        }
+      ],
+      "attentionScore": 21.32,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05524"
     },
     {
       "arxivId": "2612.05163",
@@ -261,11 +238,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 35,
+          "engagement": 38,
           "url": "https://huggingface.co/papers/2612.05163"
         }
       ],
-      "attentionScore": 20.92,
+      "attentionScore": 21.16,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05163"
     },
@@ -275,27 +252,65 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 34,
+          "engagement": 38,
           "url": "https://huggingface.co/papers/2612.03411"
         }
       ],
-      "attentionScore": 20.83,
+      "attentionScore": 21.16,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.03411"
     },
     {
-      "arxivId": "2612.05524",
-      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "arxivId": "2612.04357",
+      "title": "Grounded Policy Learning for Computer Use Agents",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.05524"
+          "engagement": 32,
+          "url": "https://huggingface.co/papers/2612.04357"
         }
       ],
-      "attentionScore": 20.74,
+      "attentionScore": 20.66,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05524"
+      "originalPaper": "https://arxiv.org/abs/2612.04357"
+    },
+    {
+      "arxivId": "2612.03144",
+      "title": "The Riemann Hypothesis for Humans",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50767156"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50756508"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 6,
+          "url": "https://news.ycombinator.com/item?id=50744016"
+        }
+      ],
+      "attentionScore": 20.6,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.03144"
+    },
+    {
+      "arxivId": "2612.05396",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 30,
+          "url": "https://huggingface.co/papers/2612.05396"
+        }
+      ],
+      "attentionScore": 20.48,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05396"
     },
     {
       "arxivId": "2612.04334",
@@ -312,46 +327,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.04334"
     },
     {
-      "arxivId": "2612.04357",
-      "title": "Grounded Policy Learning for Computer Use Agents",
+      "arxivId": "2612.06137",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.04357"
+          "engagement": 28,
+          "url": "https://huggingface.co/papers/2612.06137"
         }
       ],
-      "attentionScore": 20.39,
+      "attentionScore": 20.29,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04357"
-    },
-    {
-      "arxivId": "2612.02632",
-      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.02632"
-        }
-      ],
-      "attentionScore": 20.39,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02632"
-    },
-    {
-      "arxivId": "2612.05396",
-      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 27,
-          "url": "https://huggingface.co/papers/2612.05396"
-        }
-      ],
-      "attentionScore": 20.2,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05396"
+      "originalPaper": "https://arxiv.org/abs/2612.06137"
     },
     {
       "arxivId": "2612.02442",
@@ -392,32 +379,46 @@
       "originalPaper": "https://arxiv.org/abs/2612.03306"
     },
     {
-      "arxivId": "2612.04177",
-      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "arxivId": "2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.04177"
+          "url": "https://huggingface.co/papers/2612.06310"
         }
       ],
       "attentionScore": 19.8,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04177"
+      "originalPaper": "https://arxiv.org/abs/2612.06310"
     },
     {
-      "arxivId": "2612.06137",
-      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "arxivId": "2612.05675",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 23,
+          "url": "https://huggingface.co/papers/2612.05675"
+        }
+      ],
+      "attentionScore": 19.8,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05675"
+    },
+    {
+      "arxivId": "2612.05439",
+      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 22,
-          "url": "https://huggingface.co/papers/2612.06137"
+          "url": "https://huggingface.co/papers/2612.05439"
         }
       ],
       "attentionScore": 19.69,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06137"
+      "originalPaper": "https://arxiv.org/abs/2612.05439"
     },
     {
       "arxivId": "2612.05986",
@@ -434,32 +435,46 @@
       "originalPaper": "https://arxiv.org/abs/2612.05986"
     },
     {
-      "arxivId": "2612.05439",
-      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+      "arxivId": "2612.02821",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 21,
-          "url": "https://huggingface.co/papers/2612.05439"
+          "url": "https://huggingface.co/papers/2612.02821"
         }
       ],
       "attentionScore": 19.58,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05439"
+      "originalPaper": "https://arxiv.org/abs/2612.02821"
     },
     {
-      "arxivId": "2612.05675",
-      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "arxivId": "2611.40817",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 20,
-          "url": "https://huggingface.co/papers/2612.05675"
+          "engagement": 19,
+          "url": "https://huggingface.co/papers/2611.40817"
         }
       ],
-      "attentionScore": 19.47,
+      "attentionScore": 19.36,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05675"
+      "originalPaper": "https://arxiv.org/abs/2611.40817"
+    },
+    {
+      "arxivId": "2612.04347",
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 17,
+          "url": "https://huggingface.co/papers/2612.04347"
+        }
+      ],
+      "attentionScore": 19.12,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.04347"
     }
   ]
 }
