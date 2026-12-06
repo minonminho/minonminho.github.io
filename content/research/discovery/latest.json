@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:41:43.039889+00:00",
+  "generatedAt": "2026-12-06T01:55:11.500851+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 83
+      "items": 86
     },
     "reddit": {
       "state": "unavailable",
@@ -22,16 +22,16 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 115,
+          "engagement": 126,
           "url": "https://huggingface.co/papers/2612.03907"
         },
         {
           "source": "hackernews",
-          "engagement": 3,
+          "engagement": 4,
           "url": "https://news.ycombinator.com/item?id=50765898"
         }
       ],
-      "attentionScore": 42.46,
+      "attentionScore": 43.22,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.03907"
     },
@@ -60,16 +60,16 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 10,
+          "engagement": 12,
           "url": "https://huggingface.co/papers/2612.05654"
         },
         {
           "source": "hackernews",
-          "engagement": 2,
+          "engagement": 3,
           "url": "https://news.ycombinator.com/item?id=50766254"
         }
       ],
-      "attentionScore": 34.58,
+      "attentionScore": 35.2,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.05654"
     },
@@ -98,7 +98,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 276,
+          "engagement": 282,
           "url": "https://huggingface.co/papers/2611.41659"
         }
       ],
@@ -140,11 +140,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 233,
+          "engagement": 234,
           "url": "https://huggingface.co/papers/2612.00725"
         }
       ],
-      "attentionScore": 30.26,
+      "attentionScore": 30.3,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.00725"
     },
@@ -163,6 +163,20 @@
       "originalPaper": "https://arxiv.org/abs/2611.33896"
     },
     {
+      "arxivId": "2612.05086",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 96,
+          "url": "https://huggingface.co/papers/2612.05086"
+        }
+      ],
+      "attentionScore": 24.8,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05086"
+    },
+    {
       "arxivId": "2612.01618",
       "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
       "signals": [
@@ -177,32 +191,70 @@
       "originalPaper": "https://arxiv.org/abs/2612.01618"
     },
     {
-      "arxivId": "2612.05086",
-      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 86,
-          "url": "https://huggingface.co/papers/2612.05086"
-        }
-      ],
-      "attentionScore": 24.27,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05086"
-    },
-    {
       "arxivId": "2612.06322",
       "title": "Agentic Geometric Perception",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 69,
+          "engagement": 77,
           "url": "https://huggingface.co/papers/2612.06322"
         }
       ],
-      "attentionScore": 23.31,
+      "attentionScore": 23.77,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.06322"
+    },
+    {
+      "arxivId": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 49,
+          "url": "https://huggingface.co/papers/2612.05524"
+        }
+      ],
+      "attentionScore": 22.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05524"
+    },
+    {
+      "arxivId": "2612.02638",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 11,
+          "url": "https://news.ycombinator.com/item?id=50775764"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50764146"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 5,
+          "url": "https://news.ycombinator.com/item?id=50753414"
+        }
+      ],
+      "attentionScore": 21.97,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.02638"
+    },
+    {
+      "arxivId": "2612.03411",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 45,
+          "url": "https://huggingface.co/papers/2612.03411"
+        }
+      ],
+      "attentionScore": 21.71,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.03411"
     },
     {
       "arxivId": "2612.02018",
@@ -219,46 +271,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.02018"
     },
     {
-      "arxivId": "2612.05524",
-      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 40,
-          "url": "https://huggingface.co/papers/2612.05524"
-        }
-      ],
-      "attentionScore": 21.32,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05524"
-    },
-    {
       "arxivId": "2612.05163",
       "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 38,
+          "engagement": 39,
           "url": "https://huggingface.co/papers/2612.05163"
         }
       ],
-      "attentionScore": 21.16,
+      "attentionScore": 21.24,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05163"
-    },
-    {
-      "arxivId": "2612.03411",
-      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 38,
-          "url": "https://huggingface.co/papers/2612.03411"
-        }
-      ],
-      "attentionScore": 21.16,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03411"
     },
     {
       "arxivId": "2612.04357",
@@ -266,13 +290,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 32,
+          "engagement": 39,
           "url": "https://huggingface.co/papers/2612.04357"
         }
       ],
-      "attentionScore": 20.66,
+      "attentionScore": 21.24,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.04357"
+    },
+    {
+      "arxivId": "2612.06137",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 37,
+          "url": "https://huggingface.co/papers/2612.06137"
+        }
+      ],
+      "attentionScore": 21.08,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06137"
     },
     {
       "arxivId": "2612.03144",
@@ -280,7 +318,7 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 2,
+          "engagement": 3,
           "url": "https://news.ycombinator.com/item?id=50767156"
         },
         {
@@ -294,9 +332,23 @@
           "url": "https://news.ycombinator.com/item?id=50744016"
         }
       ],
-      "attentionScore": 20.6,
+      "attentionScore": 20.91,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.03144"
+    },
+    {
+      "arxivId": "2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 34,
+          "url": "https://huggingface.co/papers/2612.06310"
+        }
+      ],
+      "attentionScore": 20.83,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06310"
     },
     {
       "arxivId": "2612.05396",
@@ -304,13 +356,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 30,
+          "engagement": 32,
           "url": "https://huggingface.co/papers/2612.05396"
         }
       ],
-      "attentionScore": 20.48,
+      "attentionScore": 20.66,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05396"
+    },
+    {
+      "arxivId": "1907.01470",
+      "title": "All-Attention Transformer",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 32,
+          "url": "https://news.ycombinator.com/item?id=50777717"
+        }
+      ],
+      "attentionScore": 20.66,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/1907.01470"
     },
     {
       "arxivId": "2612.04334",
@@ -318,27 +384,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 30,
+          "engagement": 31,
           "url": "https://huggingface.co/papers/2612.04334"
         }
       ],
-      "attentionScore": 20.48,
+      "attentionScore": 20.57,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.04334"
     },
     {
-      "arxivId": "2612.06137",
-      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "arxivId": "2612.03306",
+      "title": "Rethinking Active Perception with Passive VLMs",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 28,
-          "url": "https://huggingface.co/papers/2612.06137"
+          "engagement": 29,
+          "url": "https://huggingface.co/papers/2612.03306"
         }
       ],
-      "attentionScore": 20.29,
+      "attentionScore": 20.39,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06137"
+      "originalPaper": "https://arxiv.org/abs/2612.03306"
     },
     {
       "arxivId": "2612.02442",
@@ -365,46 +431,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.02442"
     },
     {
-      "arxivId": "2612.03306",
-      "title": "Rethinking Active Perception with Passive VLMs",
+      "arxivId": "2612.02821",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 26,
-          "url": "https://huggingface.co/papers/2612.03306"
+          "url": "https://huggingface.co/papers/2612.02821"
         }
       ],
       "attentionScore": 20.1,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03306"
-    },
-    {
-      "arxivId": "2612.06310",
-      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.06310"
-        }
-      ],
-      "attentionScore": 19.8,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06310"
-    },
-    {
-      "arxivId": "2612.05675",
-      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.05675"
-        }
-      ],
-      "attentionScore": 19.8,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05675"
+      "originalPaper": "https://arxiv.org/abs/2612.02821"
     },
     {
       "arxivId": "2612.05439",
@@ -412,13 +450,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 22,
+          "engagement": 25,
           "url": "https://huggingface.co/papers/2612.05439"
         }
       ],
-      "attentionScore": 19.69,
+      "attentionScore": 20.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05439"
+    },
+    {
+      "arxivId": "2612.05675",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 24,
+          "url": "https://huggingface.co/papers/2612.05675"
+        }
+      ],
+      "attentionScore": 19.9,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05675"
     },
     {
       "arxivId": "2612.05986",
@@ -426,55 +478,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 21,
+          "engagement": 23,
           "url": "https://huggingface.co/papers/2612.05986"
         }
       ],
-      "attentionScore": 19.58,
+      "attentionScore": 19.8,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05986"
-    },
-    {
-      "arxivId": "2612.02821",
-      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 21,
-          "url": "https://huggingface.co/papers/2612.02821"
-        }
-      ],
-      "attentionScore": 19.58,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02821"
-    },
-    {
-      "arxivId": "2611.40817",
-      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 19,
-          "url": "https://huggingface.co/papers/2611.40817"
-        }
-      ],
-      "attentionScore": 19.36,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.40817"
-    },
-    {
-      "arxivId": "2612.04347",
-      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 17,
-          "url": "https://huggingface.co/papers/2612.04347"
-        }
-      ],
-      "attentionScore": 19.12,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04347"
     }
   ]
 }
