@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:55:11.500851+00:00",
+  "generatedAt": "2026-12-07T02:07:02.632268+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 86
+      "items": 88
     },
     "reddit": {
       "state": "unavailable",
@@ -22,7 +22,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 126,
+          "engagement": 132,
           "url": "https://huggingface.co/papers/2612.03907"
         },
         {
@@ -31,7 +31,7 @@
           "url": "https://news.ycombinator.com/item?id=50765898"
         }
       ],
-      "attentionScore": 43.22,
+      "attentionScore": 43.49,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.03907"
     },
@@ -60,7 +60,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 12,
+          "engagement": 13,
           "url": "https://huggingface.co/papers/2612.05654"
         },
         {
@@ -69,7 +69,7 @@
           "url": "https://news.ycombinator.com/item?id=50766254"
         }
       ],
-      "attentionScore": 35.2,
+      "attentionScore": 35.34,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.05654"
     },
@@ -79,7 +79,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 2,
+          "engagement": 3,
           "url": "https://huggingface.co/papers/2611.41874"
         },
         {
@@ -88,7 +88,7 @@
           "url": "https://news.ycombinator.com/item?id=50732575"
         }
       ],
-      "attentionScore": 33.15,
+      "attentionScore": 33.46,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2611.41874"
     },
@@ -98,7 +98,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 282,
+          "engagement": 285,
           "url": "https://huggingface.co/papers/2611.41659"
         }
       ],
@@ -107,60 +107,18 @@
       "originalPaper": "https://arxiv.org/abs/2611.41659"
     },
     {
-      "arxivId": "2611.27425",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 256,
-          "url": "https://news.ycombinator.com/item?id=50689903"
-        }
-      ],
-      "attentionScore": 30.81,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.27425"
-    },
-    {
-      "arxivId": "2609.37693",
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 249,
-          "url": "https://news.ycombinator.com/item?id=50685643"
-        }
-      ],
-      "attentionScore": 30.78,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2609.37693"
-    },
-    {
       "arxivId": "2612.00725",
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 234,
+          "engagement": 238,
           "url": "https://huggingface.co/papers/2612.00725"
         }
       ],
-      "attentionScore": 30.3,
+      "attentionScore": 30.43,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.00725"
-    },
-    {
-      "arxivId": "2611.33896",
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 132,
-          "url": "https://news.ycombinator.com/item?id=50694426"
-        }
-      ],
-      "attentionScore": 26.49,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.33896"
     },
     {
       "arxivId": "2612.05086",
@@ -168,11 +126,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 96,
+          "engagement": 103,
           "url": "https://huggingface.co/papers/2612.05086"
         }
       ],
-      "attentionScore": 24.8,
+      "attentionScore": 25.15,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05086"
     },
@@ -182,11 +140,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 87,
+          "engagement": 89,
           "url": "https://huggingface.co/papers/2612.01618"
         }
       ],
-      "attentionScore": 24.33,
+      "attentionScore": 24.43,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.01618"
     },
@@ -196,27 +154,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 77,
+          "engagement": 81,
           "url": "https://huggingface.co/papers/2612.06322"
         }
       ],
-      "attentionScore": 23.77,
+      "attentionScore": 24.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.06322"
     },
     {
-      "arxivId": "2612.05524",
-      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "arxivId": "2612.00568",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
       "signals": [
         {
-          "source": "huggingface",
-          "engagement": 49,
-          "url": "https://huggingface.co/papers/2612.05524"
+          "source": "hackernews",
+          "engagement": 59,
+          "url": "https://news.ycombinator.com/item?id=50736518"
         }
       ],
-      "attentionScore": 22.0,
+      "attentionScore": 22.68,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05524"
+      "originalPaper": "https://arxiv.org/abs/2612.00568"
     },
     {
       "arxivId": "2612.02638",
@@ -224,7 +182,7 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 11,
+          "engagement": 13,
           "url": "https://news.ycombinator.com/item?id=50775764"
         },
         {
@@ -238,9 +196,37 @@
           "url": "https://news.ycombinator.com/item?id=50753414"
         }
       ],
-      "attentionScore": 21.97,
+      "attentionScore": 22.26,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.02638"
+    },
+    {
+      "arxivId": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 50,
+          "url": "https://huggingface.co/papers/2612.05524"
+        }
+      ],
+      "attentionScore": 22.07,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05524"
+    },
+    {
+      "arxivId": "1907.01470",
+      "title": "All-Attention Transformer",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 50,
+          "url": "https://news.ycombinator.com/item?id=50777717"
+        }
+      ],
+      "attentionScore": 22.07,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/1907.01470"
     },
     {
       "arxivId": "2612.03411",
@@ -248,11 +234,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 45,
+          "engagement": 47,
           "url": "https://huggingface.co/papers/2612.03411"
         }
       ],
-      "attentionScore": 21.71,
+      "attentionScore": 21.86,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.03411"
     },
@@ -262,13 +248,42 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 43,
+          "engagement": 45,
           "url": "https://huggingface.co/papers/2612.02018"
+        }
+      ],
+      "attentionScore": 21.71,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.02018"
+    },
+    {
+      "arxivId": "2612.02442",
+      "title": "The Bitter Lesson Comes to Agent Harnesses",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50783798"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50757833"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 4,
+          "url": "https://news.ycombinator.com/item?id=50749174"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50742018"
         }
       ],
       "attentionScore": 21.56,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02018"
+      "originalPaper": "https://arxiv.org/abs/2612.02442"
     },
     {
       "arxivId": "2612.05163",
@@ -276,11 +291,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 39,
+          "engagement": 42,
           "url": "https://huggingface.co/papers/2612.05163"
         }
       ],
-      "attentionScore": 21.24,
+      "attentionScore": 21.48,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05163"
     },
@@ -290,11 +305,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 39,
+          "engagement": 42,
           "url": "https://huggingface.co/papers/2612.04357"
         }
       ],
-      "attentionScore": 21.24,
+      "attentionScore": 21.48,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.04357"
     },
@@ -304,13 +319,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 37,
+          "engagement": 40,
           "url": "https://huggingface.co/papers/2612.06137"
         }
       ],
-      "attentionScore": 21.08,
+      "attentionScore": 21.32,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.06137"
+    },
+    {
+      "arxivId": "2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 35,
+          "url": "https://huggingface.co/papers/2612.06310"
+        }
+      ],
+      "attentionScore": 20.92,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06310"
     },
     {
       "arxivId": "2612.03144",
@@ -337,46 +366,32 @@
       "originalPaper": "https://arxiv.org/abs/2612.03144"
     },
     {
-      "arxivId": "2612.06310",
-      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 34,
-          "url": "https://huggingface.co/papers/2612.06310"
-        }
-      ],
-      "attentionScore": 20.83,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06310"
-    },
-    {
       "arxivId": "2612.05396",
       "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 32,
+          "engagement": 33,
           "url": "https://huggingface.co/papers/2612.05396"
         }
       ],
-      "attentionScore": 20.66,
+      "attentionScore": 20.74,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05396"
     },
     {
-      "arxivId": "1907.01470",
-      "title": "All-Attention Transformer",
+      "arxivId": "2612.03306",
+      "title": "Rethinking Active Perception with Passive VLMs",
       "signals": [
         {
-          "source": "hackernews",
+          "source": "huggingface",
           "engagement": 32,
-          "url": "https://news.ycombinator.com/item?id=50777717"
+          "url": "https://huggingface.co/papers/2612.03306"
         }
       ],
       "attentionScore": 20.66,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/1907.01470"
+      "originalPaper": "https://arxiv.org/abs/2612.03306"
     },
     {
       "arxivId": "2612.04334",
@@ -393,54 +408,16 @@
       "originalPaper": "https://arxiv.org/abs/2612.04334"
     },
     {
-      "arxivId": "2612.03306",
-      "title": "Rethinking Active Perception with Passive VLMs",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.03306"
-        }
-      ],
-      "attentionScore": 20.39,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03306"
-    },
-    {
-      "arxivId": "2612.02442",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50757833"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 4,
-          "url": "https://news.ycombinator.com/item?id=50749174"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50742018"
-        }
-      ],
-      "attentionScore": 20.15,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02442"
-    },
-    {
       "arxivId": "2612.02821",
       "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 26,
+          "engagement": 31,
           "url": "https://huggingface.co/papers/2612.02821"
         }
       ],
-      "attentionScore": 20.1,
+      "attentionScore": 20.57,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.02821"
     },
@@ -450,11 +427,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 25,
+          "engagement": 27,
           "url": "https://huggingface.co/papers/2612.05439"
         }
       ],
-      "attentionScore": 20.0,
+      "attentionScore": 20.2,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05439"
     },
@@ -464,11 +441,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 24,
+          "engagement": 26,
           "url": "https://huggingface.co/papers/2612.05675"
         }
       ],
-      "attentionScore": 19.9,
+      "attentionScore": 20.1,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05675"
     },
@@ -478,13 +455,41 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 23,
+          "engagement": 24,
           "url": "https://huggingface.co/papers/2612.05986"
+        }
+      ],
+      "attentionScore": 19.9,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05986"
+    },
+    {
+      "arxivId": "2611.40817",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 23,
+          "url": "https://huggingface.co/papers/2611.40817"
         }
       ],
       "attentionScore": 19.8,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05986"
+      "originalPaper": "https://arxiv.org/abs/2611.40817"
+    },
+    {
+      "arxivId": "2612.05233",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 19,
+          "url": "https://huggingface.co/papers/2612.05233"
+        }
+      ],
+      "attentionScore": 19.36,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05233"
     }
   ]
 }
