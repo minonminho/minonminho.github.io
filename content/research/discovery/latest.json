@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:07:02.632268+00:00",
+  "generatedAt": "2026-12-08T06:55:16.523850+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 88
+      "items": 87
     },
     "reddit": {
       "state": "unavailable",
@@ -17,150 +17,46 @@
   },
   "candidates": [
     {
-      "arxivId": "2612.03907",
-      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "arxivId": "2612.07426",
+      "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
       "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 132,
-          "url": "https://huggingface.co/papers/2612.03907"
-        },
         {
           "source": "hackernews",
-          "engagement": 4,
-          "url": "https://news.ycombinator.com/item?id=50765898"
+          "engagement": 167,
+          "url": "https://news.ycombinator.com/item?id=50797112"
         }
       ],
-      "attentionScore": 43.49,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.03907"
-    },
-    {
-      "arxivId": "2612.03329",
-      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 30,
-          "url": "https://huggingface.co/papers/2612.03329"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50754201"
-        }
-      ],
-      "attentionScore": 36.89,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.03329"
-    },
-    {
-      "arxivId": "2612.05654",
-      "title": "TensorLean: Formal Verification of Production GPU Kernels",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 13,
-          "url": "https://huggingface.co/papers/2612.05654"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50766254"
-        }
-      ],
-      "attentionScore": 35.34,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.05654"
-    },
-    {
-      "arxivId": "2611.41874",
-      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 3,
-          "url": "https://huggingface.co/papers/2611.41874"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50732575"
-        }
-      ],
-      "attentionScore": 33.46,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2611.41874"
-    },
-    {
-      "arxivId": "2611.41659",
-      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 285,
-          "url": "https://huggingface.co/papers/2611.41659"
-        }
-      ],
-      "attentionScore": 30.81,
+      "attentionScore": 27.92,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.41659"
+      "originalPaper": "https://arxiv.org/abs/2612.07426"
     },
     {
-      "arxivId": "2612.00725",
-      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "arxivId": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 238,
-          "url": "https://huggingface.co/papers/2612.00725"
+          "engagement": 120,
+          "url": "https://huggingface.co/papers/2612.05429"
         }
       ],
-      "attentionScore": 30.43,
+      "attentionScore": 25.95,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.00725"
+      "originalPaper": "https://arxiv.org/abs/2612.05429"
     },
     {
-      "arxivId": "2612.05086",
-      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "arxivId": "2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 103,
-          "url": "https://huggingface.co/papers/2612.05086"
+          "engagement": 85,
+          "url": "https://huggingface.co/papers/2612.04464"
         }
       ],
-      "attentionScore": 25.15,
+      "attentionScore": 24.22,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05086"
-    },
-    {
-      "arxivId": "2612.01618",
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 89,
-          "url": "https://huggingface.co/papers/2612.01618"
-        }
-      ],
-      "attentionScore": 24.43,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.01618"
-    },
-    {
-      "arxivId": "2612.06322",
-      "title": "Agentic Geometric Perception",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 81,
-          "url": "https://huggingface.co/papers/2612.06322"
-        }
-      ],
-      "attentionScore": 24.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06322"
+      "originalPaper": "https://arxiv.org/abs/2612.04464"
     },
     {
       "arxivId": "2612.00568",
@@ -168,13 +64,47 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 59,
+          "engagement": 80,
           "url": "https://news.ycombinator.com/item?id=50736518"
         }
       ],
-      "attentionScore": 22.68,
+      "attentionScore": 23.94,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.00568"
+    },
+    {
+      "arxivId": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 1,
+          "url": "https://news.ycombinator.com/item?id=50804855"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50783798"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50757833"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 4,
+          "url": "https://news.ycombinator.com/item?id=50749174"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50742018"
+        }
+      ],
+      "attentionScore": 22.56,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.02442"
     },
     {
       "arxivId": "2612.02638",
@@ -201,18 +131,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.02638"
     },
     {
-      "arxivId": "2612.05524",
-      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "arxivId": "2612.07395",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 50,
-          "url": "https://huggingface.co/papers/2612.05524"
+          "engagement": 52,
+          "url": "https://huggingface.co/papers/2612.07395"
         }
       ],
-      "attentionScore": 22.07,
+      "attentionScore": 22.21,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05524"
+      "originalPaper": "https://arxiv.org/abs/2612.07395"
     },
     {
       "arxivId": "1907.01470",
@@ -229,117 +159,32 @@
       "originalPaper": "https://arxiv.org/abs/1907.01470"
     },
     {
-      "arxivId": "2612.03411",
-      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "arxivId": "2612.05701",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 47,
-          "url": "https://huggingface.co/papers/2612.03411"
+          "url": "https://huggingface.co/papers/2612.05701"
         }
       ],
       "attentionScore": 21.86,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03411"
+      "originalPaper": "https://arxiv.org/abs/2612.05701"
     },
     {
-      "arxivId": "2612.02018",
-      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 45,
-          "url": "https://huggingface.co/papers/2612.02018"
-        }
-      ],
-      "attentionScore": 21.71,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02018"
-    },
-    {
-      "arxivId": "2612.02442",
-      "title": "The Bitter Lesson Comes to Agent Harnesses",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50783798"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50757833"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 4,
-          "url": "https://news.ycombinator.com/item?id=50749174"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50742018"
-        }
-      ],
-      "attentionScore": 21.56,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02442"
-    },
-    {
-      "arxivId": "2612.05163",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 42,
-          "url": "https://huggingface.co/papers/2612.05163"
-        }
-      ],
-      "attentionScore": 21.48,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05163"
-    },
-    {
-      "arxivId": "2612.04357",
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 42,
-          "url": "https://huggingface.co/papers/2612.04357"
-        }
-      ],
-      "attentionScore": 21.48,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04357"
-    },
-    {
-      "arxivId": "2612.06137",
-      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "arxivId": "2612.07890",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 40,
-          "url": "https://huggingface.co/papers/2612.06137"
+          "url": "https://huggingface.co/papers/2612.07890"
         }
       ],
       "attentionScore": 21.32,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06137"
-    },
-    {
-      "arxivId": "2612.06310",
-      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 35,
-          "url": "https://huggingface.co/papers/2612.06310"
-        }
-      ],
-      "attentionScore": 20.92,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06310"
+      "originalPaper": "https://arxiv.org/abs/2612.07890"
     },
     {
       "arxivId": "2612.03144",
@@ -366,130 +211,270 @@
       "originalPaper": "https://arxiv.org/abs/2612.03144"
     },
     {
-      "arxivId": "2612.05396",
-      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "arxivId": "2612.07628",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.05396"
+          "url": "https://huggingface.co/papers/2612.07628"
         }
       ],
       "attentionScore": 20.74,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05396"
+      "originalPaper": "https://arxiv.org/abs/2612.07628"
     },
     {
-      "arxivId": "2612.03306",
-      "title": "Rethinking Active Perception with Passive VLMs",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 32,
-          "url": "https://huggingface.co/papers/2612.03306"
-        }
-      ],
-      "attentionScore": 20.66,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03306"
-    },
-    {
-      "arxivId": "2612.04334",
-      "title": "Native Autoregressive Few-step Video Diffusion Model",
+      "arxivId": "2611.35062",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 31,
-          "url": "https://huggingface.co/papers/2612.04334"
+          "url": "https://huggingface.co/papers/2611.35062"
         }
       ],
       "attentionScore": 20.57,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04334"
+      "originalPaper": "https://arxiv.org/abs/2611.35062"
     },
     {
-      "arxivId": "2612.02821",
-      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 31,
-          "url": "https://huggingface.co/papers/2612.02821"
-        }
-      ],
-      "attentionScore": 20.57,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02821"
-    },
-    {
-      "arxivId": "2612.05439",
-      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 27,
-          "url": "https://huggingface.co/papers/2612.05439"
-        }
-      ],
-      "attentionScore": 20.2,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05439"
-    },
-    {
-      "arxivId": "2612.05675",
-      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "arxivId": "2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 26,
-          "url": "https://huggingface.co/papers/2612.05675"
+          "url": "https://huggingface.co/papers/2612.11222"
         }
       ],
       "attentionScore": 20.1,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05675"
+      "originalPaper": "https://arxiv.org/abs/2612.11222"
     },
     {
-      "arxivId": "2612.05986",
-      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "arxivId": "2612.03822",
+      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 24,
-          "url": "https://huggingface.co/papers/2612.05986"
+          "engagement": 26,
+          "url": "https://huggingface.co/papers/2612.03822"
         }
       ],
-      "attentionScore": 19.9,
+      "attentionScore": 20.1,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05986"
+      "originalPaper": "https://arxiv.org/abs/2612.03822"
     },
     {
-      "arxivId": "2611.40817",
-      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "arxivId": "2612.04936",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 26,
+          "url": "https://huggingface.co/papers/2612.04936"
+        }
+      ],
+      "attentionScore": 20.1,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.04936"
+    },
+    {
+      "arxivId": "2612.05000",
+      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 23,
-          "url": "https://huggingface.co/papers/2611.40817"
+          "url": "https://huggingface.co/papers/2612.05000"
         }
       ],
       "attentionScore": 19.8,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.40817"
+      "originalPaper": "https://arxiv.org/abs/2612.05000"
     },
     {
-      "arxivId": "2612.05233",
-      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "arxivId": "2612.05783",
+      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 23,
+          "url": "https://huggingface.co/papers/2612.05783"
+        }
+      ],
+      "attentionScore": 19.8,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05783"
+    },
+    {
+      "arxivId": "2612.08340",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 22,
+          "url": "https://huggingface.co/papers/2612.08340"
+        }
+      ],
+      "attentionScore": 19.69,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.08340"
+    },
+    {
+      "arxivId": "2612.05699",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 21,
+          "url": "https://huggingface.co/papers/2612.05699"
+        }
+      ],
+      "attentionScore": 19.58,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05699"
+    },
+    {
+      "arxivId": "2612.06392",
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 21,
+          "url": "https://huggingface.co/papers/2612.06392"
+        }
+      ],
+      "attentionScore": 19.58,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06392"
+    },
+    {
+      "arxivId": "2612.07271",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 19,
-          "url": "https://huggingface.co/papers/2612.05233"
+          "url": "https://huggingface.co/papers/2612.07271"
         }
       ],
       "attentionScore": 19.36,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05233"
+      "originalPaper": "https://arxiv.org/abs/2612.07271"
+    },
+    {
+      "arxivId": "2612.04855",
+      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 17,
+          "url": "https://huggingface.co/papers/2612.04855"
+        }
+      ],
+      "attentionScore": 19.12,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.04855"
+    },
+    {
+      "arxivId": "2612.05284",
+      "title": "Robots Should Not Start Over",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 17,
+          "url": "https://huggingface.co/papers/2612.05284"
+        }
+      ],
+      "attentionScore": 19.12,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05284"
+    },
+    {
+      "arxivId": "2611.31397",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 17,
+          "url": "https://huggingface.co/papers/2611.31397"
+        }
+      ],
+      "attentionScore": 19.12,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.31397"
+    },
+    {
+      "arxivId": "2612.07585",
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 16,
+          "url": "https://huggingface.co/papers/2612.07585"
+        }
+      ],
+      "attentionScore": 19.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.07585"
+    },
+    {
+      "arxivId": "2612.07983",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 16,
+          "url": "https://huggingface.co/papers/2612.07983"
+        }
+      ],
+      "attentionScore": 19.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.07983"
+    },
+    {
+      "arxivId": "2612.06851",
+      "title": "Asynchronous Agentic Poisoning",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 16,
+          "url": "https://huggingface.co/papers/2612.06851"
+        }
+      ],
+      "attentionScore": 19.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06851"
+    },
+    {
+      "arxivId": "2612.07941",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 15,
+          "url": "https://huggingface.co/papers/2612.07941"
+        }
+      ],
+      "attentionScore": 18.87,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.07941"
+    },
+    {
+      "arxivId": "2612.06455",
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 15,
+          "url": "https://huggingface.co/papers/2612.06455"
+        }
+      ],
+      "attentionScore": 18.87,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06455"
     }
   ]
 }
