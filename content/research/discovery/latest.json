@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:55:16.523850+00:00",
+  "generatedAt": "2026-12-09T05:09:44.682642+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 87
+      "items": 82
     },
     "reddit": {
       "state": "unavailable",
@@ -17,16 +17,73 @@
   },
   "candidates": [
     {
+      "arxivId": "2612.00568",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 6,
+          "url": "https://huggingface.co/papers/2612.00568"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 81,
+          "url": "https://news.ycombinator.com/item?id=50736518"
+        }
+      ],
+      "attentionScore": 41.45,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.00568"
+    },
+    {
+      "arxivId": "2612.10041",
+      "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 8,
+          "url": "https://huggingface.co/papers/2612.10041"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50807416"
+        }
+      ],
+      "attentionScore": 34.56,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.10041"
+    },
+    {
+      "arxivId": "2612.09309",
+      "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 0,
+          "url": "https://huggingface.co/papers/2612.09309"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50811166"
+        }
+      ],
+      "attentionScore": 31.41,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.09309"
+    },
+    {
       "arxivId": "2612.07426",
       "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 167,
+          "engagement": 190,
           "url": "https://news.ycombinator.com/item?id=50797112"
         }
       ],
-      "attentionScore": 27.92,
+      "attentionScore": 28.78,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.07426"
     },
@@ -36,41 +93,55 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 120,
+          "engagement": 163,
           "url": "https://huggingface.co/papers/2612.05429"
         }
       ],
-      "attentionScore": 25.95,
+      "attentionScore": 27.77,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.05429"
     },
     {
-      "arxivId": "2612.04464",
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "arxivId": "2612.05701",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 85,
-          "url": "https://huggingface.co/papers/2612.04464"
+          "engagement": 153,
+          "url": "https://huggingface.co/papers/2612.05701"
         }
       ],
-      "attentionScore": 24.22,
+      "attentionScore": 27.37,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04464"
+      "originalPaper": "https://arxiv.org/abs/2612.05701"
     },
     {
-      "arxivId": "2612.00568",
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "arxivId": "2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
       "signals": [
         {
-          "source": "hackernews",
-          "engagement": 80,
-          "url": "https://news.ycombinator.com/item?id=50736518"
+          "source": "huggingface",
+          "engagement": 110,
+          "url": "https://huggingface.co/papers/2612.11222"
         }
       ],
-      "attentionScore": 23.94,
+      "attentionScore": 25.49,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.00568"
+      "originalPaper": "https://arxiv.org/abs/2612.11222"
+    },
+    {
+      "arxivId": "2612.11533",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 65,
+          "url": "https://huggingface.co/papers/2612.11533"
+        }
+      ],
+      "attentionScore": 23.06,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.11533"
     },
     {
       "arxivId": "2612.02442",
@@ -78,7 +149,7 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 1,
+          "engagement": 2,
           "url": "https://news.ycombinator.com/item?id=50804855"
         },
         {
@@ -102,9 +173,37 @@
           "url": "https://news.ycombinator.com/item?id=50742018"
         }
       ],
-      "attentionScore": 22.56,
+      "attentionScore": 22.97,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.02442"
+    },
+    {
+      "arxivId": "2612.05657",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 61,
+          "url": "https://huggingface.co/papers/2612.05657"
+        }
+      ],
+      "attentionScore": 22.81,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05657"
+    },
+    {
+      "arxivId": "2612.11702",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 61,
+          "url": "https://huggingface.co/papers/2612.11702"
+        }
+      ],
+      "attentionScore": 22.81,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.11702"
     },
     {
       "arxivId": "2612.02638",
@@ -131,20 +230,6 @@
       "originalPaper": "https://arxiv.org/abs/2612.02638"
     },
     {
-      "arxivId": "2612.07395",
-      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 52,
-          "url": "https://huggingface.co/papers/2612.07395"
-        }
-      ],
-      "attentionScore": 22.21,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.07395"
-    },
-    {
       "arxivId": "1907.01470",
       "title": "All-Attention Transformer",
       "signals": [
@@ -159,32 +244,60 @@
       "originalPaper": "https://arxiv.org/abs/1907.01470"
     },
     {
-      "arxivId": "2612.05701",
-      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "arxivId": "2612.10935",
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 47,
-          "url": "https://huggingface.co/papers/2612.05701"
+          "engagement": 48,
+          "url": "https://huggingface.co/papers/2612.10935"
         }
       ],
-      "attentionScore": 21.86,
+      "attentionScore": 21.93,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05701"
+      "originalPaper": "https://arxiv.org/abs/2612.10935"
     },
     {
-      "arxivId": "2612.07890",
-      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "arxivId": "2612.08340",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 40,
-          "url": "https://huggingface.co/papers/2612.07890"
+          "engagement": 42,
+          "url": "https://huggingface.co/papers/2612.08340"
         }
       ],
-      "attentionScore": 21.32,
+      "attentionScore": 21.48,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.07890"
+      "originalPaper": "https://arxiv.org/abs/2612.08340"
+    },
+    {
+      "arxivId": "2612.07585",
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 36,
+          "url": "https://huggingface.co/papers/2612.07585"
+        }
+      ],
+      "attentionScore": 21.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.07585"
+    },
+    {
+      "arxivId": "2612.06732",
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 35,
+          "url": "https://huggingface.co/papers/2612.06732"
+        }
+      ],
+      "attentionScore": 20.92,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06732"
     },
     {
       "arxivId": "2612.03144",
@@ -211,214 +324,88 @@
       "originalPaper": "https://arxiv.org/abs/2612.03144"
     },
     {
-      "arxivId": "2612.07628",
-      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "arxivId": "2612.11007",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.07628"
+          "engagement": 32,
+          "url": "https://huggingface.co/papers/2612.11007"
         }
       ],
-      "attentionScore": 20.74,
+      "attentionScore": 20.66,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.07628"
+      "originalPaper": "https://arxiv.org/abs/2612.11007"
     },
     {
-      "arxivId": "2611.35062",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "arxivId": "2612.11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 31,
-          "url": "https://huggingface.co/papers/2611.35062"
+          "url": "https://huggingface.co/papers/2612.11712"
         }
       ],
       "attentionScore": 20.57,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.35062"
+      "originalPaper": "https://arxiv.org/abs/2612.11712"
     },
     {
-      "arxivId": "2612.11222",
-      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "arxivId": "2612.02290",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 26,
-          "url": "https://huggingface.co/papers/2612.11222"
+          "engagement": 30,
+          "url": "https://huggingface.co/papers/2612.02290"
         }
       ],
-      "attentionScore": 20.1,
+      "attentionScore": 20.48,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11222"
+      "originalPaper": "https://arxiv.org/abs/2612.02290"
     },
     {
-      "arxivId": "2612.03822",
-      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+      "arxivId": "2612.12517",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 26,
-          "url": "https://huggingface.co/papers/2612.03822"
+          "engagement": 25,
+          "url": "https://huggingface.co/papers/2612.12517"
         }
       ],
-      "attentionScore": 20.1,
+      "attentionScore": 20.0,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03822"
+      "originalPaper": "https://arxiv.org/abs/2612.12517"
     },
     {
-      "arxivId": "2612.04936",
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 26,
-          "url": "https://huggingface.co/papers/2612.04936"
-        }
-      ],
-      "attentionScore": 20.1,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04936"
-    },
-    {
-      "arxivId": "2612.05000",
-      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.05000"
-        }
-      ],
-      "attentionScore": 19.8,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05000"
-    },
-    {
-      "arxivId": "2612.05783",
-      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.05783"
-        }
-      ],
-      "attentionScore": 19.8,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05783"
-    },
-    {
-      "arxivId": "2612.08340",
-      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 22,
-          "url": "https://huggingface.co/papers/2612.08340"
-        }
-      ],
-      "attentionScore": 19.69,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.08340"
-    },
-    {
-      "arxivId": "2612.05699",
-      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "arxivId": "2612.10884",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 21,
-          "url": "https://huggingface.co/papers/2612.05699"
+          "url": "https://huggingface.co/papers/2612.10884"
         }
       ],
       "attentionScore": 19.58,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05699"
+      "originalPaper": "https://arxiv.org/abs/2612.10884"
     },
     {
-      "arxivId": "2612.06392",
-      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "arxivId": "2612.10531",
+      "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 21,
-          "url": "https://huggingface.co/papers/2612.06392"
+          "url": "https://huggingface.co/papers/2612.10531"
         }
       ],
       "attentionScore": 19.58,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06392"
-    },
-    {
-      "arxivId": "2612.07271",
-      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 19,
-          "url": "https://huggingface.co/papers/2612.07271"
-        }
-      ],
-      "attentionScore": 19.36,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.07271"
-    },
-    {
-      "arxivId": "2612.04855",
-      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 17,
-          "url": "https://huggingface.co/papers/2612.04855"
-        }
-      ],
-      "attentionScore": 19.12,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.04855"
-    },
-    {
-      "arxivId": "2612.05284",
-      "title": "Robots Should Not Start Over",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 17,
-          "url": "https://huggingface.co/papers/2612.05284"
-        }
-      ],
-      "attentionScore": 19.12,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05284"
-    },
-    {
-      "arxivId": "2611.31397",
-      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 17,
-          "url": "https://huggingface.co/papers/2611.31397"
-        }
-      ],
-      "attentionScore": 19.12,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.31397"
-    },
-    {
-      "arxivId": "2612.07585",
-      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 16,
-          "url": "https://huggingface.co/papers/2612.07585"
-        }
-      ],
-      "attentionScore": 19.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.07585"
+      "originalPaper": "https://arxiv.org/abs/2612.10531"
     },
     {
       "arxivId": "2612.07983",
@@ -426,55 +413,83 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 16,
+          "engagement": 21,
           "url": "https://huggingface.co/papers/2612.07983"
         }
       ],
-      "attentionScore": 19.0,
+      "attentionScore": 19.58,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.07983"
     },
     {
-      "arxivId": "2612.06851",
-      "title": "Asynchronous Agentic Poisoning",
+      "arxivId": "2612.07734",
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 16,
-          "url": "https://huggingface.co/papers/2612.06851"
+          "engagement": 20,
+          "url": "https://huggingface.co/papers/2612.07734"
         }
       ],
-      "attentionScore": 19.0,
+      "attentionScore": 19.47,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06851"
+      "originalPaper": "https://arxiv.org/abs/2612.07734"
     },
     {
-      "arxivId": "2612.07941",
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "arxivId": "2612.11709",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 15,
-          "url": "https://huggingface.co/papers/2612.07941"
+          "engagement": 20,
+          "url": "https://huggingface.co/papers/2612.11709"
         }
       ],
-      "attentionScore": 18.87,
+      "attentionScore": 19.47,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.07941"
+      "originalPaper": "https://arxiv.org/abs/2612.11709"
     },
     {
-      "arxivId": "2612.06455",
-      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "arxivId": "2612.10354",
+      "title": "Nanolize Code with Agents",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 15,
-          "url": "https://huggingface.co/papers/2612.06455"
+          "engagement": 18,
+          "url": "https://huggingface.co/papers/2612.10354"
         }
       ],
-      "attentionScore": 18.87,
+      "attentionScore": 19.24,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.06455"
+      "originalPaper": "https://arxiv.org/abs/2612.10354"
+    },
+    {
+      "arxivId": "2612.11880",
+      "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 17,
+          "url": "https://huggingface.co/papers/2612.11880"
+        }
+      ],
+      "attentionScore": 19.12,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.11880"
+    },
+    {
+      "arxivId": "2612.06330",
+      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 17,
+          "url": "https://huggingface.co/papers/2612.06330"
+        }
+      ],
+      "attentionScore": 19.12,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.06330"
     }
   ]
 }
