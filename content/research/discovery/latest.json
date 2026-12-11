@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:04:29.366678+00:00",
+  "generatedAt": "2026-12-11T10:40:12.285082+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 83
+      "items": 76
     },
     "reddit": {
       "state": "unavailable",
@@ -17,42 +17,23 @@
   },
   "candidates": [
     {
-      "arxivId": "2612.12957",
-      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "arxivId": "2612.14592",
+      "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 3,
-          "url": "https://huggingface.co/papers/2612.12957"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 1,
-          "url": "https://news.ycombinator.com/item?id=50825606"
-        }
-      ],
-      "attentionScore": 32.73,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.12957"
-    },
-    {
-      "arxivId": "2612.09309",
-      "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 0,
-          "url": "https://huggingface.co/papers/2612.09309"
+          "engagement": 2,
+          "url": "https://huggingface.co/papers/2612.14592"
         },
         {
           "source": "hackernews",
           "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50811166"
+          "url": "https://news.ycombinator.com/item?id=50835914"
         }
       ],
-      "attentionScore": 31.41,
+      "attentionScore": 32.83,
       "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.09309"
+      "originalPaper": "https://arxiv.org/abs/2612.14592"
     },
     {
       "arxivId": "2612.07426",
@@ -69,18 +50,46 @@
       "originalPaper": "https://arxiv.org/abs/2612.07426"
     },
     {
+      "arxivId": "2612.11844",
+      "title": "Coding2Anything",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 189,
+          "url": "https://huggingface.co/papers/2612.11844"
+        }
+      ],
+      "attentionScore": 28.75,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.11844"
+    },
+    {
       "arxivId": "2612.13694",
       "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 164,
+          "engagement": 177,
           "url": "https://news.ycombinator.com/item?id=50821821"
         }
       ],
-      "attentionScore": 27.81,
+      "attentionScore": 28.3,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.13694"
+    },
+    {
+      "arxivId": "2612.11463",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 159,
+          "url": "https://huggingface.co/papers/2612.11463"
+        }
+      ],
+      "attentionScore": 27.61,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.11463"
     },
     {
       "arxivId": "2612.13820",
@@ -88,163 +97,69 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 109,
+          "engagement": 116,
           "url": "https://huggingface.co/papers/2612.13820"
         }
       ],
-      "attentionScore": 25.44,
+      "attentionScore": 25.77,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.13820"
     },
     {
-      "arxivId": "2612.09310",
-      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "arxivId": "2612.17246",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 87,
-          "url": "https://huggingface.co/papers/2612.09310"
+          "engagement": 77,
+          "url": "https://huggingface.co/papers/2612.17246"
         }
       ],
-      "attentionScore": 24.33,
+      "attentionScore": 23.77,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.09310"
+      "originalPaper": "https://arxiv.org/abs/2612.17246"
     },
     {
-      "arxivId": "2612.11567",
-      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "arxivId": "2612.14777",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 74,
-          "url": "https://huggingface.co/papers/2612.11567"
+          "engagement": 75,
+          "url": "https://huggingface.co/papers/2612.14777"
         }
       ],
-      "attentionScore": 23.6,
+      "attentionScore": 23.66,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11567"
+      "originalPaper": "https://arxiv.org/abs/2612.14777"
     },
     {
-      "arxivId": "2612.12838",
-      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "arxivId": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 74,
-          "url": "https://huggingface.co/papers/2612.12838"
+          "engagement": 63,
+          "url": "https://huggingface.co/papers/2612.17181"
         }
       ],
-      "attentionScore": 23.6,
+      "attentionScore": 22.94,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.12838"
+      "originalPaper": "https://arxiv.org/abs/2612.17181"
     },
     {
-      "arxivId": "2612.09708",
-      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "arxivId": "2612.15097",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 74,
-          "url": "https://huggingface.co/papers/2612.09708"
+          "engagement": 59,
+          "url": "https://huggingface.co/papers/2612.15097"
         }
       ],
-      "attentionScore": 23.6,
+      "attentionScore": 22.68,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.09708"
-    },
-    {
-      "arxivId": "2612.00978",
-      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 72,
-          "url": "https://huggingface.co/papers/2612.00978"
-        }
-      ],
-      "attentionScore": 23.49,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.00978"
-    },
-    {
-      "arxivId": "2612.05657",
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 65,
-          "url": "https://huggingface.co/papers/2612.05657"
-        }
-      ],
-      "attentionScore": 23.06,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05657"
-    },
-    {
-      "arxivId": "2612.11844",
-      "title": "Coding2Anything",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 60,
-          "url": "https://huggingface.co/papers/2612.11844"
-        }
-      ],
-      "attentionScore": 22.75,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11844"
-    },
-    {
-      "arxivId": "2612.12517",
-      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 56,
-          "url": "https://huggingface.co/papers/2612.12517"
-        }
-      ],
-      "attentionScore": 22.48,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.12517"
-    },
-    {
-      "arxivId": "2612.02638",
-      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 13,
-          "url": "https://news.ycombinator.com/item?id=50775764"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50764146"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 5,
-          "url": "https://news.ycombinator.com/item?id=50753414"
-        }
-      ],
-      "attentionScore": 22.26,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02638"
-    },
-    {
-      "arxivId": "2612.11712",
-      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 52,
-          "url": "https://huggingface.co/papers/2612.11712"
-        }
-      ],
-      "attentionScore": 22.21,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11712"
+      "originalPaper": "https://arxiv.org/abs/2612.15097"
     },
     {
       "arxivId": "1907.01470",
@@ -261,183 +176,46 @@
       "originalPaper": "https://arxiv.org/abs/1907.01470"
     },
     {
-      "arxivId": "2612.13005",
-      "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+      "arxivId": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 44,
-          "url": "https://huggingface.co/papers/2612.13005"
-        }
-      ],
-      "attentionScore": 21.63,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.13005"
-    },
-    {
-      "arxivId": "2612.02442",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50804855"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50783798"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50757833"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 4,
-          "url": "https://news.ycombinator.com/item?id=50749174"
+          "engagement": 43,
+          "url": "https://huggingface.co/papers/2612.17172"
         }
       ],
       "attentionScore": 21.56,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.02442"
+      "originalPaper": "https://arxiv.org/abs/2612.17172"
     },
     {
-      "arxivId": "2612.11463",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 42,
-          "url": "https://huggingface.co/papers/2612.11463"
-        }
-      ],
-      "attentionScore": 21.48,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11463"
-    },
-    {
-      "arxivId": "2612.15097",
-      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 41,
-          "url": "https://huggingface.co/papers/2612.15097"
-        }
-      ],
-      "attentionScore": 21.4,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.15097"
-    },
-    {
-      "arxivId": "2612.13082",
-      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "arxivId": "2612.15016",
+      "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 38,
-          "url": "https://huggingface.co/papers/2612.13082"
+          "url": "https://huggingface.co/papers/2612.15016"
         }
       ],
       "attentionScore": 21.16,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.13082"
+      "originalPaper": "https://arxiv.org/abs/2612.15016"
     },
     {
-      "arxivId": "2612.00568",
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "arxivId": "2612.13254",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 36,
-          "url": "https://huggingface.co/papers/2612.00568"
+          "url": "https://huggingface.co/papers/2612.13254"
         }
       ],
       "attentionScore": 21.0,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.00568"
-    },
-    {
-      "arxivId": "2612.03144",
-      "title": "The Riemann Hypothesis for Humans",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50767156"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50756508"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 6,
-          "url": "https://news.ycombinator.com/item?id=50744016"
-        }
-      ],
-      "attentionScore": 20.91,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03144"
-    },
-    {
-      "arxivId": "2612.13699",
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.13699"
-        }
-      ],
-      "attentionScore": 20.74,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.13699"
-    },
-    {
-      "arxivId": "2612.13700",
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.13700"
-        }
-      ],
-      "attentionScore": 20.74,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.13700"
-    },
-    {
-      "arxivId": "2612.09674",
-      "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 31,
-          "url": "https://huggingface.co/papers/2612.09674"
-        }
-      ],
-      "attentionScore": 20.57,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.09674"
-    },
-    {
-      "arxivId": "2612.11880",
-      "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 31,
-          "url": "https://huggingface.co/papers/2612.11880"
-        }
-      ],
-      "attentionScore": 20.57,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11880"
+      "originalPaper": "https://arxiv.org/abs/2612.13254"
     },
     {
       "arxivId": "2612.14240",
@@ -445,41 +223,228 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 29,
+          "engagement": 35,
           "url": "https://huggingface.co/papers/2612.14240"
         }
       ],
-      "attentionScore": 20.39,
+      "attentionScore": 20.92,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.14240"
     },
     {
-      "arxivId": "2612.09718",
-      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+      "arxivId": "2612.11116",
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 28,
-          "url": "https://huggingface.co/papers/2612.09718"
+          "engagement": 33,
+          "url": "https://huggingface.co/papers/2612.11116"
         }
       ],
-      "attentionScore": 20.29,
+      "attentionScore": 20.74,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.09718"
+      "originalPaper": "https://arxiv.org/abs/2612.11116"
     },
     {
-      "arxivId": "2612.07734",
-      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "arxivId": "2612.16321",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 29,
+          "url": "https://huggingface.co/papers/2612.16321"
+        }
+      ],
+      "attentionScore": 20.39,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.16321"
+    },
+    {
+      "arxivId": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 29,
+          "url": "https://huggingface.co/papers/2612.15631"
+        }
+      ],
+      "attentionScore": 20.39,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.15631"
+    },
+    {
+      "arxivId": "2612.15486",
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 28,
-          "url": "https://huggingface.co/papers/2612.07734"
+          "url": "https://huggingface.co/papers/2612.15486"
         }
       ],
       "attentionScore": 20.29,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.07734"
+      "originalPaper": "https://arxiv.org/abs/2612.15486"
+    },
+    {
+      "arxivId": "2612.16851",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 27,
+          "url": "https://huggingface.co/papers/2612.16851"
+        }
+      ],
+      "attentionScore": 20.2,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.16851"
+    },
+    {
+      "arxivId": "2612.02638",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 13,
+          "url": "https://news.ycombinator.com/item?id=50775764"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50764146"
+        }
+      ],
+      "attentionScore": 20.02,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.02638"
+    },
+    {
+      "arxivId": "2612.15230",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 25,
+          "url": "https://huggingface.co/papers/2612.15230"
+        }
+      ],
+      "attentionScore": 20.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.15230"
+    },
+    {
+      "arxivId": "2612.17335",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 25,
+          "url": "https://huggingface.co/papers/2612.17335"
+        }
+      ],
+      "attentionScore": 20.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.17335"
+    },
+    {
+      "arxivId": "2612.16984",
+      "title": "Can Coding Agents Build Search Engines?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 25,
+          "url": "https://huggingface.co/papers/2612.16984"
+        }
+      ],
+      "attentionScore": 20.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.16984"
+    },
+    {
+      "arxivId": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 25,
+          "url": "https://huggingface.co/papers/2612.17346"
+        }
+      ],
+      "attentionScore": 20.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.17346"
+    },
+    {
+      "arxivId": "2612.14377",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 25,
+          "url": "https://huggingface.co/papers/2612.14377"
+        }
+      ],
+      "attentionScore": 20.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.14377"
+    },
+    {
+      "arxivId": "2612.05870",
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 24,
+          "url": "https://huggingface.co/papers/2612.05870"
+        }
+      ],
+      "attentionScore": 19.9,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.05870"
+    },
+    {
+      "arxivId": "2612.16918",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 23,
+          "url": "https://huggingface.co/papers/2612.16918"
+        }
+      ],
+      "attentionScore": 19.8,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.16918"
+    },
+    {
+      "arxivId": "2612.14489",
+      "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 22,
+          "url": "https://huggingface.co/papers/2612.14489"
+        }
+      ],
+      "attentionScore": 19.69,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.14489"
+    },
+    {
+      "arxivId": "2612.15485",
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 21,
+          "url": "https://huggingface.co/papers/2612.15485"
+        }
+      ],
+      "attentionScore": 19.58,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.15485"
     }
   ]
 }
