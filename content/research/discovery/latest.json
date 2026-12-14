@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:54:42.223630+00:00",
+  "generatedAt": "2026-12-14T09:12:35.646332+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 74
+      "items": 77
     },
     "reddit": {
       "state": "unavailable",
@@ -16,6 +16,25 @@
     }
   },
   "candidates": [
+    {
+      "arxivId": "2612.15466",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 5,
+          "url": "https://huggingface.co/papers/2612.15466"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 5,
+          "url": "https://news.ycombinator.com/item?id=50880596"
+        }
+      ],
+      "attentionScore": 34.47,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.15466"
+    },
     {
       "arxivId": "2612.14592",
       "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
@@ -41,11 +60,11 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 223,
+          "engagement": 225,
           "url": "https://news.ycombinator.com/item?id=50855968"
         }
       ],
-      "attentionScore": 29.93,
+      "attentionScore": 30.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2509.24372"
     },
@@ -83,13 +102,41 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 131,
+          "engagement": 140,
           "url": "https://huggingface.co/papers/2612.17181"
         }
       ],
-      "attentionScore": 26.45,
+      "attentionScore": 26.83,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.17181"
+    },
+    {
+      "arxivId": "2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 105,
+          "url": "https://huggingface.co/papers/2612.16318"
+        }
+      ],
+      "attentionScore": 25.25,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.16318"
+    },
+    {
+      "arxivId": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 100,
+          "url": "https://huggingface.co/papers/2612.17172"
+        }
+      ],
+      "attentionScore": 25.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.17172"
     },
     {
       "arxivId": "2612.14777",
@@ -97,11 +144,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 93,
+          "engagement": 95,
           "url": "https://huggingface.co/papers/2612.14777"
         }
       ],
-      "attentionScore": 24.64,
+      "attentionScore": 24.75,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.14777"
     },
@@ -111,27 +158,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 87,
+          "engagement": 90,
           "url": "https://huggingface.co/papers/2612.17246"
         }
       ],
-      "attentionScore": 24.33,
+      "attentionScore": 24.49,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.17246"
-    },
-    {
-      "arxivId": "2612.11463",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 75,
-          "url": "https://huggingface.co/papers/2612.11463"
-        }
-      ],
-      "attentionScore": 23.66,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11463"
     },
     {
       "arxivId": "2612.15631",
@@ -139,41 +172,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 60,
+          "engagement": 73,
           "url": "https://huggingface.co/papers/2612.15631"
         }
       ],
-      "attentionScore": 22.75,
+      "attentionScore": 23.54,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.15631"
     },
     {
-      "arxivId": "2612.15097",
-      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "arxivId": "2511.16710",
+      "title": "Unblockable Communication with Gravity [pdf]",
       "signals": [
         {
-          "source": "huggingface",
-          "engagement": 60,
-          "url": "https://huggingface.co/papers/2612.15097"
+          "source": "hackernews",
+          "engagement": 47,
+          "url": "https://news.ycombinator.com/item?id=50872467"
         }
       ],
-      "attentionScore": 22.75,
+      "attentionScore": 21.86,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.15097"
-    },
-    {
-      "arxivId": "2612.17172",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 55,
-          "url": "https://huggingface.co/papers/2612.17172"
-        }
-      ],
-      "attentionScore": 22.42,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.17172"
+      "originalPaper": "https://arxiv.org/abs/2511.16710"
     },
     {
       "arxivId": "2612.15464",
@@ -181,13 +200,55 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 42,
+          "engagement": 46,
           "url": "https://huggingface.co/papers/2612.15464"
         }
       ],
-      "attentionScore": 21.48,
+      "attentionScore": 21.78,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.15464"
+    },
+    {
+      "arxivId": "2612.17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 45,
+          "url": "https://huggingface.co/papers/2612.17072"
+        }
+      ],
+      "attentionScore": 21.71,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.17072"
+    },
+    {
+      "arxivId": "2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 45,
+          "url": "https://huggingface.co/papers/2612.18627"
+        }
+      ],
+      "attentionScore": 21.71,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.18627"
+    },
+    {
+      "arxivId": "2612.15910",
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 43,
+          "url": "https://huggingface.co/papers/2612.15910"
+        }
+      ],
+      "attentionScore": 21.56,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.15910"
     },
     {
       "arxivId": "2612.15016",
@@ -204,32 +265,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.15016"
     },
     {
-      "arxivId": "2612.15910",
-      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "arxivId": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 40,
-          "url": "https://huggingface.co/papers/2612.15910"
+          "engagement": 41,
+          "url": "https://huggingface.co/papers/2612.17346"
         }
       ],
-      "attentionScore": 21.32,
+      "attentionScore": 21.4,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.15910"
-    },
-    {
-      "arxivId": "2511.16710",
-      "title": "Unblockable Communication with Gravity [pdf]",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 39,
-          "url": "https://news.ycombinator.com/item?id=50872467"
-        }
-      ],
-      "attentionScore": 21.24,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2511.16710"
+      "originalPaper": "https://arxiv.org/abs/2612.17346"
     },
     {
       "arxivId": "2612.16918",
@@ -237,41 +284,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 37,
+          "engagement": 38,
           "url": "https://huggingface.co/papers/2612.16918"
         }
       ],
-      "attentionScore": 21.08,
+      "attentionScore": 21.16,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.16918"
-    },
-    {
-      "arxivId": "2612.13254",
-      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 37,
-          "url": "https://huggingface.co/papers/2612.13254"
-        }
-      ],
-      "attentionScore": 21.08,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.13254"
-    },
-    {
-      "arxivId": "2612.17346",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 36,
-          "url": "https://huggingface.co/papers/2612.17346"
-        }
-      ],
-      "attentionScore": 21.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.17346"
     },
     {
       "arxivId": "2612.15230",
@@ -279,13 +298,55 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 33,
+          "engagement": 37,
           "url": "https://huggingface.co/papers/2612.15230"
         }
       ],
-      "attentionScore": 20.74,
+      "attentionScore": 21.08,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.15230"
+    },
+    {
+      "arxivId": "2612.16851",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 35,
+          "url": "https://huggingface.co/papers/2612.16851"
+        }
+      ],
+      "attentionScore": 20.92,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.16851"
+    },
+    {
+      "arxivId": "2612.17541",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 34,
+          "url": "https://huggingface.co/papers/2612.17541"
+        }
+      ],
+      "attentionScore": 20.83,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.17541"
+    },
+    {
+      "arxivId": "2612.14377",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 34,
+          "url": "https://huggingface.co/papers/2612.14377"
+        }
+      ],
+      "attentionScore": 20.83,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.14377"
     },
     {
       "arxivId": "2612.16984",
@@ -293,13 +354,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 32,
+          "engagement": 33,
           "url": "https://huggingface.co/papers/2612.16984"
+        }
+      ],
+      "attentionScore": 20.74,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.16984"
+    },
+    {
+      "arxivId": "2611.38678",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 32,
+          "url": "https://huggingface.co/papers/2611.38678"
         }
       ],
       "attentionScore": 20.66,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.16984"
+      "originalPaper": "https://arxiv.org/abs/2611.38678"
     },
     {
       "arxivId": "2612.16321",
@@ -316,72 +391,16 @@
       "originalPaper": "https://arxiv.org/abs/2612.16321"
     },
     {
-      "arxivId": "2612.14377",
-      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 32,
-          "url": "https://huggingface.co/papers/2612.14377"
-        }
-      ],
-      "attentionScore": 20.66,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.14377"
-    },
-    {
-      "arxivId": "2611.38678",
-      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2611.38678"
-        }
-      ],
-      "attentionScore": 20.39,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.38678"
-    },
-    {
-      "arxivId": "2612.16851",
-      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.16851"
-        }
-      ],
-      "attentionScore": 20.39,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.16851"
-    },
-    {
-      "arxivId": "2612.15486",
-      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.15486"
-        }
-      ],
-      "attentionScore": 20.39,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.15486"
-    },
-    {
       "arxivId": "2612.17335",
       "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 27,
+          "engagement": 31,
           "url": "https://huggingface.co/papers/2612.17335"
         }
       ],
-      "attentionScore": 20.2,
+      "attentionScore": 20.57,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.17335"
     },
@@ -391,55 +410,41 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 26,
+          "engagement": 30,
           "url": "https://huggingface.co/papers/2612.14489"
         }
       ],
-      "attentionScore": 20.1,
+      "attentionScore": 20.48,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.14489"
     },
     {
-      "arxivId": "2612.17336",
-      "title": "Agentic Video Motion Editing with Point Tracks",
+      "arxivId": "2612.18985",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 24,
-          "url": "https://huggingface.co/papers/2612.17336"
+          "engagement": 28,
+          "url": "https://huggingface.co/papers/2612.18985"
         }
       ],
-      "attentionScore": 19.9,
+      "attentionScore": 20.29,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.17336"
+      "originalPaper": "https://arxiv.org/abs/2612.18985"
     },
     {
-      "arxivId": "2612.05870",
-      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "arxivId": "2612.16694",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 24,
-          "url": "https://huggingface.co/papers/2612.05870"
+          "engagement": 28,
+          "url": "https://huggingface.co/papers/2612.16694"
         }
       ],
-      "attentionScore": 19.9,
+      "attentionScore": 20.29,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.05870"
-    },
-    {
-      "arxivId": "2612.15485",
-      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 24,
-          "url": "https://huggingface.co/papers/2612.15485"
-        }
-      ],
-      "attentionScore": 19.9,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.15485"
+      "originalPaper": "https://arxiv.org/abs/2612.16694"
     }
   ]
 }
