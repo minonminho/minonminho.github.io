@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:21:30.035287+00:00",
+  "generatedAt": "2026-12-17T01:38:22.871635+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 74
+      "items": 76
     },
     "reddit": {
       "state": "unavailable",
@@ -22,7 +22,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 51,
+          "engagement": 64,
           "url": "https://huggingface.co/papers/2612.22951"
         },
         {
@@ -31,7 +31,7 @@
           "url": "https://news.ycombinator.com/item?id=50909206"
         }
       ],
-      "attentionScore": 38.56,
+      "attentionScore": 39.41,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.22951"
     },
@@ -79,41 +79,13 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 230,
+          "engagement": 231,
           "url": "https://news.ycombinator.com/item?id=50855968"
         }
       ],
-      "attentionScore": 30.17,
+      "attentionScore": 30.2,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2509.24372"
-    },
-    {
-      "arxivId": "2612.13694",
-      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 181,
-          "url": "https://news.ycombinator.com/item?id=50821821"
-        }
-      ],
-      "attentionScore": 28.45,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.13694"
-    },
-    {
-      "arxivId": "2612.18501",
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 150,
-          "url": "https://huggingface.co/papers/2612.18501"
-        }
-      ],
-      "attentionScore": 27.25,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.18501"
     },
     {
       "arxivId": "2612.22573",
@@ -121,13 +93,41 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 118,
+          "engagement": 225,
           "url": "https://huggingface.co/papers/2612.22573"
         }
       ],
-      "attentionScore": 25.86,
+      "attentionScore": 30.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.22573"
+    },
+    {
+      "arxivId": "2612.23815",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 216,
+          "url": "https://news.ycombinator.com/item?id=50919789"
+        }
+      ],
+      "attentionScore": 29.7,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.23815"
+    },
+    {
+      "arxivId": "2612.18501",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 155,
+          "url": "https://huggingface.co/papers/2612.18501"
+        }
+      ],
+      "attentionScore": 27.45,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.18501"
     },
     {
       "arxivId": "2612.20313",
@@ -135,55 +135,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 96,
+          "engagement": 99,
           "url": "https://huggingface.co/papers/2612.20313"
         }
       ],
-      "attentionScore": 24.8,
+      "attentionScore": 24.95,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.20313"
-    },
-    {
-      "arxivId": "2612.19038",
-      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 72,
-          "url": "https://huggingface.co/papers/2612.19038"
-        }
-      ],
-      "attentionScore": 23.49,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.19038"
-    },
-    {
-      "arxivId": "2612.19018",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 54,
-          "url": "https://news.ycombinator.com/item?id=50906326"
-        }
-      ],
-      "attentionScore": 22.35,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.19018"
-    },
-    {
-      "arxivId": "2612.21487",
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 51,
-          "url": "https://huggingface.co/papers/2612.21487"
-        }
-      ],
-      "attentionScore": 22.14,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.21487"
     },
     {
       "arxivId": "2612.22396",
@@ -191,13 +149,93 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 48,
+          "engagement": 97,
           "url": "https://huggingface.co/papers/2612.22396"
+        }
+      ],
+      "attentionScore": 24.85,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.22396"
+    },
+    {
+      "arxivId": "2612.19038",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 71,
+          "url": "https://huggingface.co/papers/2612.19038"
+        }
+      ],
+      "attentionScore": 23.43,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.19038"
+    },
+    {
+      "arxivId": "2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 57,
+          "url": "https://huggingface.co/papers/2612.21487"
+        }
+      ],
+      "attentionScore": 22.55,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.21487"
+    },
+    {
+      "arxivId": "2612.19018",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 57,
+          "url": "https://news.ycombinator.com/item?id=50906326"
+        }
+      ],
+      "attentionScore": 22.55,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.19018"
+    },
+    {
+      "arxivId": "2612.15100",
+      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50919448"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 1,
+          "url": "https://news.ycombinator.com/item?id=50915186"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 18,
+          "url": "https://news.ycombinator.com/item?id=50909787"
+        }
+      ],
+      "attentionScore": 21.97,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.15100"
+    },
+    {
+      "arxivId": "2612.21728",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 48,
+          "url": "https://huggingface.co/papers/2612.21728"
         }
       ],
       "attentionScore": 21.93,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.22396"
+      "originalPaper": "https://arxiv.org/abs/2612.21728"
     },
     {
       "arxivId": "2511.16710",
@@ -214,18 +252,18 @@
       "originalPaper": "https://arxiv.org/abs/2511.16710"
     },
     {
-      "arxivId": "2612.21728",
-      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "arxivId": "2612.11004",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 46,
-          "url": "https://huggingface.co/papers/2612.21728"
+          "engagement": 41,
+          "url": "https://huggingface.co/papers/2612.11004"
         }
       ],
-      "attentionScore": 21.78,
+      "attentionScore": 21.4,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.21728"
+      "originalPaper": "https://arxiv.org/abs/2612.11004"
     },
     {
       "arxivId": "2612.19433",
@@ -247,41 +285,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 37,
+          "engagement": 39,
           "url": "https://huggingface.co/papers/2612.18082"
         }
       ],
-      "attentionScore": 21.08,
+      "attentionScore": 21.24,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.18082"
-    },
-    {
-      "arxivId": "2612.11004",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.11004"
-        }
-      ],
-      "attentionScore": 20.74,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11004"
-    },
-    {
-      "arxivId": "2612.22942",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 32,
-          "url": "https://huggingface.co/papers/2612.22942"
-        }
-      ],
-      "attentionScore": 20.66,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.22942"
     },
     {
       "arxivId": "2612.21257",
@@ -289,13 +299,41 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 30,
+          "engagement": 36,
           "url": "https://huggingface.co/papers/2612.21257"
         }
       ],
-      "attentionScore": 20.48,
+      "attentionScore": 21.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.21257"
+    },
+    {
+      "arxivId": "2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 36,
+          "url": "https://huggingface.co/papers/2612.22942"
+        }
+      ],
+      "attentionScore": 21.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.22942"
+    },
+    {
+      "arxivId": "2612.24800",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 35,
+          "url": "https://huggingface.co/papers/2612.24800"
+        }
+      ],
+      "attentionScore": 20.92,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.24800"
     },
     {
       "arxivId": "2612.20551",
@@ -303,11 +341,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 28,
+          "engagement": 29,
           "url": "https://huggingface.co/papers/2612.20551"
         }
       ],
-      "attentionScore": 20.29,
+      "attentionScore": 20.39,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.20551"
     },
@@ -317,11 +355,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 28,
+          "engagement": 29,
           "url": "https://huggingface.co/papers/2612.18192"
         }
       ],
-      "attentionScore": 20.29,
+      "attentionScore": 20.39,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.18192"
     },
@@ -331,46 +369,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 26,
+          "engagement": 28,
           "url": "https://huggingface.co/papers/2612.13532"
         }
       ],
-      "attentionScore": 20.1,
+      "attentionScore": 20.29,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.13532"
-    },
-    {
-      "arxivId": "2612.24800",
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 25,
-          "url": "https://huggingface.co/papers/2612.24800"
-        }
-      ],
-      "attentionScore": 20.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.24800"
-    },
-    {
-      "arxivId": "2612.15100",
-      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 1,
-          "url": "https://news.ycombinator.com/item?id=50915186"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 16,
-          "url": "https://news.ycombinator.com/item?id=50909787"
-        }
-      ],
-      "attentionScore": 20.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.15100"
     },
     {
       "arxivId": "2612.16507",
@@ -387,16 +392,30 @@
       "originalPaper": "https://arxiv.org/abs/2612.16507"
     },
     {
+      "arxivId": "2612.23625",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 22,
+          "url": "https://huggingface.co/papers/2612.23625"
+        }
+      ],
+      "attentionScore": 19.69,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.23625"
+    },
+    {
       "arxivId": "2612.21970",
       "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 20,
+          "engagement": 22,
           "url": "https://huggingface.co/papers/2612.21970"
         }
       ],
-      "attentionScore": 19.47,
+      "attentionScore": 19.69,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.21970"
     },
@@ -406,27 +425,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 19,
+          "engagement": 20,
           "url": "https://huggingface.co/papers/2612.18693"
         }
       ],
-      "attentionScore": 19.36,
+      "attentionScore": 19.47,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.18693"
-    },
-    {
-      "arxivId": "2612.18769",
-      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 19,
-          "url": "https://huggingface.co/papers/2612.18769"
-        }
-      ],
-      "attentionScore": 19.36,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.18769"
     },
     {
       "arxivId": "2612.21946",
@@ -434,11 +439,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 18,
+          "engagement": 20,
           "url": "https://huggingface.co/papers/2612.21946"
         }
       ],
-      "attentionScore": 19.24,
+      "attentionScore": 19.47,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.21946"
     },
