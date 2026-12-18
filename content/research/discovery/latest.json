@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:56:59.112998+00:00",
+  "generatedAt": "2026-12-18T23:56:45.476180+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 77
+      "items": 84
     },
     "reddit": {
       "state": "unavailable",
@@ -17,113 +17,75 @@
   },
   "candidates": [
     {
-      "arxivId": "2612.22951",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 76,
-          "url": "https://huggingface.co/papers/2612.22951"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50909206"
-        }
-      ],
-      "attentionScore": 40.13,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.22951"
-    },
-    {
       "arxivId": "2612.21142",
       "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 2,
+          "engagement": 3,
           "url": "https://huggingface.co/papers/2612.21142"
         },
         {
           "source": "hackernews",
-          "engagement": 25,
+          "engagement": 27,
           "url": "https://news.ycombinator.com/item?id=50925475"
         }
       ],
-      "attentionScore": 36.41,
+      "attentionScore": 36.93,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.21142"
     },
     {
-      "arxivId": "2612.18018",
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "arxivId": "2612.29300",
+      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 6,
-          "url": "https://huggingface.co/papers/2612.18018"
+          "engagement": 4,
+          "url": "https://huggingface.co/papers/2612.29300"
         },
         {
           "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50944667"
+          "engagement": 1,
+          "url": "https://news.ycombinator.com/item?id=50950225"
         }
       ],
-      "attentionScore": 33.86,
+      "attentionScore": 33.0,
       "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.18018"
+      "originalPaper": "https://arxiv.org/abs/2612.29300"
     },
     {
-      "arxivId": "2612.22806",
-      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 3,
-          "url": "https://huggingface.co/papers/2612.22806"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50909635"
-        }
-      ],
-      "attentionScore": 33.15,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.22806"
-    },
-    {
-      "arxivId": "2612.25095",
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "arxivId": "2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 2,
-          "url": "https://huggingface.co/papers/2612.25095"
+          "url": "https://huggingface.co/papers/2612.28106"
         },
         {
           "source": "hackernews",
           "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50927940"
+          "url": "https://news.ycombinator.com/item?id=50949823"
         }
       ],
       "attentionScore": 32.83,
       "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.25095"
+      "originalPaper": "https://arxiv.org/abs/2612.28106"
     },
     {
-      "arxivId": "2612.22573",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "arxivId": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 258,
-          "url": "https://huggingface.co/papers/2612.22573"
+          "engagement": 336,
+          "url": "https://huggingface.co/papers/2612.23279"
         }
       ],
       "attentionScore": 30.81,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.22573"
+      "originalPaper": "https://arxiv.org/abs/2612.23279"
     },
     {
       "arxivId": "2612.23815",
@@ -131,55 +93,27 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 241,
+          "engagement": 245,
           "url": "https://news.ycombinator.com/item?id=50919789"
         }
       ],
-      "attentionScore": 30.52,
+      "attentionScore": 30.65,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.23815"
     },
     {
-      "arxivId": "2509.24372",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "arxivId": "2612.26424",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 232,
-          "url": "https://news.ycombinator.com/item?id=50855968"
+          "engagement": 191,
+          "url": "https://news.ycombinator.com/item?id=50946331"
         }
       ],
-      "attentionScore": 30.23,
+      "attentionScore": 28.82,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2509.24372"
-    },
-    {
-      "arxivId": "2612.22396",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 211,
-          "url": "https://huggingface.co/papers/2612.22396"
-        }
-      ],
-      "attentionScore": 29.53,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.22396"
-    },
-    {
-      "arxivId": "2612.21936",
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 192,
-          "url": "https://huggingface.co/papers/2612.21936"
-        }
-      ],
-      "attentionScore": 28.86,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.21936"
+      "originalPaper": "https://arxiv.org/abs/2612.26424"
     },
     {
       "arxivId": "2612.11568",
@@ -187,18 +121,23 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 98,
+          "engagement": 102,
           "url": "https://huggingface.co/papers/2612.11568"
         }
       ],
-      "attentionScore": 24.9,
+      "attentionScore": 25.1,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.11568"
     },
     {
       "arxivId": "2612.15100",
-      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+      "title": "After 35 years, a proof that constant-time hash tables need randomness",
       "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 1,
+          "url": "https://news.ycombinator.com/item?id=50950757"
+        },
         {
           "source": "hackernews",
           "engagement": 1,
@@ -220,9 +159,65 @@
           "url": "https://news.ycombinator.com/item?id=50909787"
         }
       ],
-      "attentionScore": 22.97,
+      "attentionScore": 23.97,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.15100"
+    },
+    {
+      "arxivId": "2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 69,
+          "url": "https://huggingface.co/papers/2612.28817"
+        }
+      ],
+      "attentionScore": 23.31,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.28817"
+    },
+    {
+      "arxivId": "2612.29160",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 61,
+          "url": "https://huggingface.co/papers/2612.29160"
+        }
+      ],
+      "attentionScore": 22.81,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.29160"
+    },
+    {
+      "arxivId": "2612.28743",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 60,
+          "url": "https://news.ycombinator.com/item?id=50948271"
+        }
+      ],
+      "attentionScore": 22.75,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.28743"
+    },
+    {
+      "arxivId": "2612.25958",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 57,
+          "url": "https://huggingface.co/papers/2612.25958"
+        }
+      ],
+      "attentionScore": 22.55,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.25958"
     },
     {
       "arxivId": "2612.19018",
@@ -239,18 +234,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.19018"
     },
     {
-      "arxivId": "2612.25958",
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "arxivId": "2612.29238",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 54,
-          "url": "https://huggingface.co/papers/2612.25958"
+          "engagement": 56,
+          "url": "https://huggingface.co/papers/2612.29238"
         }
       ],
-      "attentionScore": 22.35,
+      "attentionScore": 22.48,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.25958"
+      "originalPaper": "https://arxiv.org/abs/2612.29238"
     },
     {
       "arxivId": "2511.16710",
@@ -265,6 +260,48 @@
       "attentionScore": 21.93,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2511.16710"
+    },
+    {
+      "arxivId": "2612.29132",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 47,
+          "url": "https://huggingface.co/papers/2612.29132"
+        }
+      ],
+      "attentionScore": 21.86,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.29132"
+    },
+    {
+      "arxivId": "2612.27404",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 47,
+          "url": "https://huggingface.co/papers/2612.27404"
+        }
+      ],
+      "attentionScore": 21.86,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.27404"
+    },
+    {
+      "arxivId": "2612.26075",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 42,
+          "url": "https://huggingface.co/papers/2612.26075"
+        }
+      ],
+      "attentionScore": 21.48,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.26075"
     },
     {
       "arxivId": "2612.23814",
@@ -296,102 +333,74 @@
       "originalPaper": "https://arxiv.org/abs/2612.23814"
     },
     {
-      "arxivId": "2612.26075",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 41,
-          "url": "https://huggingface.co/papers/2612.26075"
-        }
-      ],
-      "attentionScore": 21.4,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.26075"
-    },
-    {
-      "arxivId": "2612.11004",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 41,
-          "url": "https://huggingface.co/papers/2612.11004"
-        }
-      ],
-      "attentionScore": 21.4,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.11004"
-    },
-    {
-      "arxivId": "2612.21257",
-      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 40,
-          "url": "https://huggingface.co/papers/2612.21257"
-        }
-      ],
-      "attentionScore": 21.32,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.21257"
-    },
-    {
       "arxivId": "2612.21769",
       "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 38,
+          "engagement": 41,
           "url": "https://huggingface.co/papers/2612.21769"
         }
       ],
-      "attentionScore": 21.16,
+      "attentionScore": 21.4,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.21769"
     },
     {
-      "arxivId": "2612.24800",
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "arxivId": "2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 41,
+          "url": "https://huggingface.co/papers/2612.21936"
+        }
+      ],
+      "attentionScore": 21.4,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.21936"
+    },
+    {
+      "arxivId": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 40,
+          "url": "https://huggingface.co/papers/2612.29072"
+        }
+      ],
+      "attentionScore": 21.32,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.29072"
+    },
+    {
+      "arxivId": "2612.29005",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 38,
-          "url": "https://huggingface.co/papers/2612.24800"
+          "url": "https://huggingface.co/papers/2612.29005"
         }
       ],
       "attentionScore": 21.16,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.24800"
+      "originalPaper": "https://arxiv.org/abs/2612.29005"
     },
     {
-      "arxivId": "2612.22942",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "arxivId": "2612.29408",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 36,
-          "url": "https://huggingface.co/papers/2612.22942"
+          "engagement": 38,
+          "url": "https://huggingface.co/papers/2612.29408"
         }
       ],
-      "attentionScore": 21.0,
+      "attentionScore": 21.16,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.22942"
-    },
-    {
-      "arxivId": "2612.26709",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.26709"
-        }
-      ],
-      "attentionScore": 20.74,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.26709"
+      "originalPaper": "https://arxiv.org/abs/2612.29408"
     },
     {
       "arxivId": "2612.23913",
@@ -399,27 +408,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 31,
+          "engagement": 37,
           "url": "https://huggingface.co/papers/2612.23913"
         }
       ],
-      "attentionScore": 20.57,
+      "attentionScore": 21.08,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.23913"
     },
     {
-      "arxivId": "2612.13532",
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "arxivId": "2612.26709",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 30,
-          "url": "https://huggingface.co/papers/2612.13532"
+          "engagement": 36,
+          "url": "https://huggingface.co/papers/2612.26709"
         }
       ],
-      "attentionScore": 20.48,
+      "attentionScore": 21.0,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.13532"
+      "originalPaper": "https://arxiv.org/abs/2612.26709"
     },
     {
       "arxivId": "2611.09218",
@@ -427,13 +436,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 28,
+          "engagement": 29,
           "url": "https://huggingface.co/papers/2611.09218"
         }
       ],
-      "attentionScore": 20.29,
+      "attentionScore": 20.39,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.09218"
+    },
+    {
+      "arxivId": "2611.29513",
+      "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 29,
+          "url": "https://news.ycombinator.com/item?id=50946711"
+        }
+      ],
+      "attentionScore": 20.39,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2611.29513"
     },
     {
       "arxivId": "2612.25636",
@@ -441,55 +464,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 24,
+          "engagement": 28,
           "url": "https://huggingface.co/papers/2612.25636"
         }
       ],
-      "attentionScore": 19.9,
+      "attentionScore": 20.29,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.25636"
     },
     {
-      "arxivId": "2612.23625",
-      "title": "Finding scientific opportunities for artificial intelligence",
+      "arxivId": "2612.28590",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.23625"
+          "engagement": 21,
+          "url": "https://huggingface.co/papers/2612.28590"
         }
       ],
-      "attentionScore": 19.8,
+      "attentionScore": 19.58,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.23625"
-    },
-    {
-      "arxivId": "2612.21970",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.21970"
-        }
-      ],
-      "attentionScore": 19.8,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.21970"
-    },
-    {
-      "arxivId": "2612.18693",
-      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 20,
-          "url": "https://huggingface.co/papers/2612.18693"
-        }
-      ],
-      "attentionScore": 19.47,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.18693"
+      "originalPaper": "https://arxiv.org/abs/2612.28590"
     }
   ]
 }
