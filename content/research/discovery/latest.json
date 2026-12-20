@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:36:23.594651+00:00",
+  "generatedAt": "2026-12-20T23:57:17.248626+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 87
+      "items": 83
     },
     "reddit": {
       "state": "unavailable",
@@ -60,7 +60,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 4,
+          "engagement": 5,
           "url": "https://huggingface.co/papers/2612.29300"
         },
         {
@@ -69,7 +69,7 @@
           "url": "https://news.ycombinator.com/item?id=50950225"
         }
       ],
-      "attentionScore": 33.0,
+      "attentionScore": 33.24,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.29300"
     },
@@ -79,11 +79,11 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 245,
+          "engagement": 247,
           "url": "https://news.ycombinator.com/item?id=50919789"
         }
       ],
-      "attentionScore": 30.65,
+      "attentionScore": 30.72,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.23815"
     },
@@ -93,11 +93,11 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 209,
+          "engagement": 210,
           "url": "https://news.ycombinator.com/item?id=50946331"
         }
       ],
-      "attentionScore": 29.46,
+      "attentionScore": 29.49,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.26424"
     },
@@ -107,11 +107,11 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 107,
+          "engagement": 112,
           "url": "https://news.ycombinator.com/item?id=50958326"
         }
       ],
-      "attentionScore": 25.34,
+      "attentionScore": 25.58,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.28930"
     },
@@ -121,13 +121,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 105,
+          "engagement": 109,
           "url": "https://huggingface.co/papers/2612.11568"
         }
       ],
-      "attentionScore": 25.25,
+      "attentionScore": 25.44,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.11568"
+    },
+    {
+      "arxivId": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 101,
+          "url": "https://huggingface.co/papers/2612.23279"
+        }
+      ],
+      "attentionScore": 25.05,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.23279"
     },
     {
       "arxivId": "2612.28817",
@@ -135,11 +149,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 82,
+          "engagement": 88,
           "url": "https://huggingface.co/papers/2612.28817"
         }
       ],
-      "attentionScore": 24.06,
+      "attentionScore": 24.38,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.28817"
     },
@@ -178,30 +192,16 @@
       "originalPaper": "https://arxiv.org/abs/2612.15100"
     },
     {
-      "arxivId": "2612.23279",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 77,
-          "url": "https://huggingface.co/papers/2612.23279"
-        }
-      ],
-      "attentionScore": 23.77,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.23279"
-    },
-    {
       "arxivId": "2612.29160",
       "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 67,
+          "engagement": 69,
           "url": "https://huggingface.co/papers/2612.29160"
         }
       ],
-      "attentionScore": 23.19,
+      "attentionScore": 23.31,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.29160"
     },
@@ -211,13 +211,27 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 64,
+          "engagement": 67,
           "url": "https://news.ycombinator.com/item?id=50948271"
         }
       ],
-      "attentionScore": 23.0,
+      "attentionScore": 23.19,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.28743"
+    },
+    {
+      "arxivId": "2612.29238",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 59,
+          "url": "https://huggingface.co/papers/2612.29238"
+        }
+      ],
+      "attentionScore": 22.68,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.29238"
     },
     {
       "arxivId": "2612.25958",
@@ -234,20 +248,6 @@
       "originalPaper": "https://arxiv.org/abs/2612.25958"
     },
     {
-      "arxivId": "2612.29238",
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 58,
-          "url": "https://huggingface.co/papers/2612.29238"
-        }
-      ],
-      "attentionScore": 22.62,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.29238"
-    },
-    {
       "arxivId": "2612.19018",
       "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
       "signals": [
@@ -262,16 +262,45 @@
       "originalPaper": "https://arxiv.org/abs/2612.19018"
     },
     {
+      "arxivId": "2612.22767",
+      "title": "The Three-Body Problem Is Computationally Hard",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 4,
+          "url": "https://news.ycombinator.com/item?id=50979246"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50973373"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 4,
+          "url": "https://news.ycombinator.com/item?id=50964901"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=50958477"
+        }
+      ],
+      "attentionScore": 22.46,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.22767"
+    },
+    {
       "arxivId": "2612.25628",
       "title": "FEAL: The First Exam for Agentic Laboratories",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 52,
+          "engagement": 54,
           "url": "https://huggingface.co/papers/2612.25628"
         }
       ],
-      "attentionScore": 22.21,
+      "attentionScore": 22.35,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.25628"
     },
@@ -281,11 +310,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 50,
+          "engagement": 52,
           "url": "https://huggingface.co/papers/2612.29132"
         }
       ],
-      "attentionScore": 22.07,
+      "attentionScore": 22.21,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.29132"
     },
@@ -304,18 +333,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.27404"
     },
     {
-      "arxivId": "2511.16710",
-      "title": "Unblockable Communication with Gravity [pdf]",
+      "arxivId": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
       "signals": [
         {
-          "source": "hackernews",
-          "engagement": 48,
-          "url": "https://news.ycombinator.com/item?id=50872467"
+          "source": "huggingface",
+          "engagement": 49,
+          "url": "https://huggingface.co/papers/2612.29072"
         }
       ],
-      "attentionScore": 21.93,
+      "attentionScore": 22.0,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2511.16710"
+      "originalPaper": "https://arxiv.org/abs/2612.29072"
     },
     {
       "arxivId": "2612.29408",
@@ -323,27 +352,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 47,
+          "engagement": 48,
           "url": "https://huggingface.co/papers/2612.29408"
         }
       ],
-      "attentionScore": 21.86,
+      "attentionScore": 21.93,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.29408"
-    },
-    {
-      "arxivId": "2612.29072",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 46,
-          "url": "https://huggingface.co/papers/2612.29072"
-        }
-      ],
-      "attentionScore": 21.78,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.29072"
     },
     {
       "arxivId": "2612.26075",
@@ -351,11 +366,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 43,
+          "engagement": 44,
           "url": "https://huggingface.co/papers/2612.26075"
         }
       ],
-      "attentionScore": 21.56,
+      "attentionScore": 21.63,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.26075"
     },
@@ -365,11 +380,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 42,
+          "engagement": 43,
           "url": "https://huggingface.co/papers/2612.29005"
         }
       ],
-      "attentionScore": 21.48,
+      "attentionScore": 21.56,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.29005"
     },
@@ -379,11 +394,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 42,
+          "engagement": 43,
           "url": "https://huggingface.co/papers/2612.21769"
         }
       ],
-      "attentionScore": 21.48,
+      "attentionScore": 21.56,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.21769"
     },
@@ -431,32 +446,32 @@
       "originalPaper": "https://arxiv.org/abs/2612.23814"
     },
     {
-      "arxivId": "2612.23913",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 37,
-          "url": "https://huggingface.co/papers/2612.23913"
-        }
-      ],
-      "attentionScore": 21.08,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.23913"
-    },
-    {
       "arxivId": "2612.26709",
       "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 37,
+          "engagement": 39,
           "url": "https://huggingface.co/papers/2612.26709"
         }
       ],
-      "attentionScore": 21.08,
+      "attentionScore": 21.24,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.26709"
+    },
+    {
+      "arxivId": "2612.23913",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 38,
+          "url": "https://huggingface.co/papers/2612.23913"
+        }
+      ],
+      "attentionScore": 21.16,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.23913"
     },
     {
       "arxivId": "2611.29513",
@@ -473,18 +488,18 @@
       "originalPaper": "https://arxiv.org/abs/2611.29513"
     },
     {
-      "arxivId": "2612.25636",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "arxivId": "2611.09218",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.25636"
+          "engagement": 30,
+          "url": "https://huggingface.co/papers/2611.09218"
         }
       ],
-      "attentionScore": 20.39,
+      "attentionScore": 20.48,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.25636"
+      "originalPaper": "https://arxiv.org/abs/2611.09218"
     }
   ]
 }
