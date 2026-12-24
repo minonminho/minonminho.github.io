@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:48:36.931235+00:00",
+  "generatedAt": "2026-12-24T00:56:32.848955+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 79
+      "items": 76
     },
     "reddit": {
       "state": "unavailable",
@@ -17,56 +17,42 @@
   },
   "candidates": [
     {
-      "arxivId": "2612.20556",
-      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "arxivId": "2612.33075",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 14,
-          "url": "https://huggingface.co/papers/2612.20556"
+          "url": "https://huggingface.co/papers/2612.33075"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=51021362"
+        }
+      ],
+      "attentionScore": 35.47,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.33075"
+    },
+    {
+      "arxivId": "2612.32252",
+      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 15,
+          "url": "https://huggingface.co/papers/2612.32252"
         },
         {
           "source": "hackernews",
           "engagement": 1,
-          "url": "https://news.ycombinator.com/item?id=50950541"
+          "url": "https://news.ycombinator.com/item?id=51030823"
         }
       ],
-      "attentionScore": 34.74,
+      "attentionScore": 34.87,
       "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.20556"
-    },
-    {
-      "arxivId": "2612.28106",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 4,
-          "url": "https://huggingface.co/papers/2612.28106"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50949823"
-        }
-      ],
-      "attentionScore": 33.41,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.28106"
-    },
-    {
-      "arxivId": "2612.23815",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 247,
-          "url": "https://news.ycombinator.com/item?id=50919789"
-        }
-      ],
-      "attentionScore": 30.72,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.23815"
+      "originalPaper": "https://arxiv.org/abs/2612.32252"
     },
     {
       "arxivId": "2612.26424",
@@ -88,11 +74,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 176,
+          "engagement": 201,
           "url": "https://huggingface.co/papers/2612.34628"
         }
       ],
-      "attentionScore": 28.27,
+      "attentionScore": 29.18,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.34628"
     },
@@ -102,41 +88,13 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 169,
+          "engagement": 170,
           "url": "https://news.ycombinator.com/item?id=50982646"
         }
       ],
-      "attentionScore": 28.0,
+      "attentionScore": 28.04,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2611.34923"
-    },
-    {
-      "arxivId": "2612.18102",
-      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 168,
-          "url": "https://huggingface.co/papers/2612.18102"
-        }
-      ],
-      "attentionScore": 27.96,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.18102"
-    },
-    {
-      "arxivId": "2612.12272",
-      "title": "Demystifying Thinking With Images",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 151,
-          "url": "https://huggingface.co/papers/2612.12272"
-        }
-      ],
-      "attentionScore": 27.29,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.12272"
     },
     {
       "arxivId": "2612.28930",
@@ -153,46 +111,60 @@
       "originalPaper": "https://arxiv.org/abs/2612.28930"
     },
     {
-      "arxivId": "2612.31363",
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 84,
-          "url": "https://huggingface.co/papers/2612.31363"
-        }
-      ],
-      "attentionScore": 24.17,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.31363"
-    },
-    {
-      "arxivId": "2612.10994",
-      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 77,
-          "url": "https://huggingface.co/papers/2612.10994"
-        }
-      ],
-      "attentionScore": 23.77,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.10994"
-    },
-    {
       "arxivId": "2612.33656",
       "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 75,
+          "engagement": 100,
           "url": "https://huggingface.co/papers/2612.33656"
         }
       ],
-      "attentionScore": 23.66,
+      "attentionScore": 25.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.33656"
+    },
+    {
+      "arxivId": "2612.36899",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 94,
+          "url": "https://huggingface.co/papers/2612.36899"
+        }
+      ],
+      "attentionScore": 24.7,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.36899"
+    },
+    {
+      "arxivId": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 84,
+          "url": "https://huggingface.co/papers/2612.35593"
+        }
+      ],
+      "attentionScore": 24.17,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.35593"
+    },
+    {
+      "arxivId": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 78,
+          "url": "https://huggingface.co/papers/2612.35514"
+        }
+      ],
+      "attentionScore": 23.83,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.35514"
     },
     {
       "arxivId": "2612.28743",
@@ -209,18 +181,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.28743"
     },
     {
-      "arxivId": "2612.19990",
-      "title": "Can Video Generation Models Really Learn to Reason?",
+      "arxivId": "2612.32595",
+      "title": "Making AI represent knowledge more accurately using less space",
       "signals": [
         {
-          "source": "huggingface",
-          "engagement": 62,
-          "url": "https://huggingface.co/papers/2612.19990"
+          "source": "hackernews",
+          "engagement": 66,
+          "url": "https://news.ycombinator.com/item?id=51013783"
         }
       ],
-      "attentionScore": 22.87,
+      "attentionScore": 23.12,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.19990"
+      "originalPaper": "https://arxiv.org/abs/2612.32595"
     },
     {
       "arxivId": "2612.22767",
@@ -252,46 +224,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.22767"
     },
     {
-      "arxivId": "2612.25628",
-      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "arxivId": "2612.30173",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 55,
-          "url": "https://huggingface.co/papers/2612.25628"
+          "url": "https://huggingface.co/papers/2612.30173"
         }
       ],
       "attentionScore": 22.42,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.25628"
-    },
-    {
-      "arxivId": "2612.32595",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 51,
-          "url": "https://news.ycombinator.com/item?id=51013783"
-        }
-      ],
-      "attentionScore": 22.14,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.32595"
-    },
-    {
-      "arxivId": "2612.28863",
-      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 47,
-          "url": "https://huggingface.co/papers/2612.28863"
-        }
-      ],
-      "attentionScore": 21.86,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.28863"
+      "originalPaper": "https://arxiv.org/abs/2612.30173"
     },
     {
       "arxivId": "2612.34550",
@@ -299,42 +243,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 45,
+          "engagement": 52,
           "url": "https://huggingface.co/papers/2612.34550"
         }
       ],
-      "attentionScore": 21.71,
+      "attentionScore": 22.21,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.34550"
-    },
-    {
-      "arxivId": "2612.23814",
-      "title": "Faster Program Loading on Linux",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50940736"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50932316"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 5,
-          "url": "https://news.ycombinator.com/item?id=50927843"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 2,
-          "url": "https://news.ycombinator.com/item?id=50917027"
-        }
-      ],
-      "attentionScore": 21.48,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.23814"
     },
     {
       "arxivId": "2612.34577",
@@ -342,11 +257,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 41,
+          "engagement": 45,
           "url": "https://huggingface.co/papers/2612.34577"
         }
       ],
-      "attentionScore": 21.4,
+      "attentionScore": 21.71,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.34577"
     },
@@ -356,13 +271,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 40,
+          "engagement": 43,
           "url": "https://huggingface.co/papers/2612.35234"
         }
       ],
-      "attentionScore": 21.32,
+      "attentionScore": 21.56,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.35234"
+    },
+    {
+      "arxivId": "2612.31362",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 41,
+          "url": "https://huggingface.co/papers/2612.31362"
+        }
+      ],
+      "attentionScore": 21.4,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.31362"
     },
     {
       "arxivId": "2612.34071",
@@ -370,27 +299,69 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 37,
+          "engagement": 40,
           "url": "https://huggingface.co/papers/2612.34071"
         }
       ],
-      "attentionScore": 21.08,
+      "attentionScore": 21.32,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.34071"
     },
     {
-      "arxivId": "2612.29491",
-      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "arxivId": "2612.37744",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 39,
+          "url": "https://huggingface.co/papers/2612.37744"
+        }
+      ],
+      "attentionScore": 21.24,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.37744"
+    },
+    {
+      "arxivId": "2612.36998",
+      "title": "Looping Can Improve LLM Self-Assessment",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 36,
-          "url": "https://huggingface.co/papers/2612.29491"
+          "url": "https://huggingface.co/papers/2612.36998"
         }
       ],
       "attentionScore": 21.0,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.29491"
+      "originalPaper": "https://arxiv.org/abs/2612.36998"
+    },
+    {
+      "arxivId": "2612.35428",
+      "title": "Intellect-4",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 36,
+          "url": "https://huggingface.co/papers/2612.35428"
+        }
+      ],
+      "attentionScore": 21.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.35428"
+    },
+    {
+      "arxivId": "2612.35410",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 35,
+          "url": "https://huggingface.co/papers/2612.35410"
+        }
+      ],
+      "attentionScore": 20.92,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.35410"
     },
     {
       "arxivId": "2612.29342",
@@ -398,27 +369,32 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 33,
+          "engagement": 35,
           "url": "https://huggingface.co/papers/2612.29342"
         }
       ],
-      "attentionScore": 20.74,
+      "attentionScore": 20.92,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.29342"
     },
     {
-      "arxivId": "2612.31262",
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "arxivId": "2612.03914",
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
       "signals": [
         {
-          "source": "huggingface",
-          "engagement": 32,
-          "url": "https://huggingface.co/papers/2612.31262"
+          "source": "hackernews",
+          "engagement": 20,
+          "url": "https://news.ycombinator.com/item?id=51015097"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=50930794"
         }
       ],
-      "attentionScore": 20.66,
+      "attentionScore": 20.89,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.31262"
+      "originalPaper": "https://arxiv.org/abs/2612.03914"
     },
     {
       "arxivId": "2611.29513",
@@ -435,18 +411,18 @@
       "originalPaper": "https://arxiv.org/abs/2611.29513"
     },
     {
-      "arxivId": "2612.31362",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "arxivId": "2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.31362"
+          "url": "https://huggingface.co/papers/2612.37602"
         }
       ],
       "attentionScore": 20.39,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.31362"
+      "originalPaper": "https://arxiv.org/abs/2612.37602"
     },
     {
       "arxivId": "2612.14168",
@@ -463,18 +439,32 @@
       "originalPaper": "https://arxiv.org/abs/2612.14168"
     },
     {
-      "arxivId": "2612.21142",
-      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "arxivId": "2612.36271",
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
       "signals": [
         {
-          "source": "hackernews",
-          "engagement": 27,
-          "url": "https://news.ycombinator.com/item?id=50925475"
+          "source": "huggingface",
+          "engagement": 26,
+          "url": "https://huggingface.co/papers/2612.36271"
         }
       ],
-      "attentionScore": 20.2,
+      "attentionScore": 20.1,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.21142"
+      "originalPaper": "https://arxiv.org/abs/2612.36271"
+    },
+    {
+      "arxivId": "2612.33998",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 26,
+          "url": "https://huggingface.co/papers/2612.33998"
+        }
+      ],
+      "attentionScore": 20.1,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.33998"
     }
   ]
 }
