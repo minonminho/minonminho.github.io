@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:40:38.739452+00:00",
+  "generatedAt": "2026-12-27T00:10:25.301864+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 60
+      "items": 56
     },
     "reddit": {
       "state": "unavailable",
@@ -22,7 +22,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 214,
+          "engagement": 216,
           "url": "https://huggingface.co/papers/2612.37536"
         },
         {
@@ -31,7 +31,7 @@
           "url": "https://news.ycombinator.com/item?id=51036927"
         }
       ],
-      "attentionScore": 45.63,
+      "attentionScore": 45.7,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.37536"
     },
@@ -41,7 +41,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 94,
+          "engagement": 91,
           "url": "https://huggingface.co/papers/2612.37079"
         },
         {
@@ -50,7 +50,7 @@
           "url": "https://news.ycombinator.com/item?id=51036134"
         }
       ],
-      "attentionScore": 40.7,
+      "attentionScore": 40.54,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.37079"
     },
@@ -60,7 +60,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 78,
+          "engagement": 59,
           "url": "https://huggingface.co/papers/2612.31967"
         },
         {
@@ -69,9 +69,28 @@
           "url": "https://news.ycombinator.com/item?id=51047906"
         }
       ],
-      "attentionScore": 40.25,
+      "attentionScore": 39.1,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.31967"
+    },
+    {
+      "arxivId": "2612.39025",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 12,
+          "url": "https://huggingface.co/papers/2612.39025"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 3,
+          "url": "https://news.ycombinator.com/item?id=51064622"
+        }
+      ],
+      "attentionScore": 35.2,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.39025"
     },
     {
       "arxivId": "2612.39766",
@@ -79,13 +98,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 224,
+          "engagement": 232,
           "url": "https://huggingface.co/papers/2612.39766"
         }
       ],
-      "attentionScore": 29.97,
+      "attentionScore": 30.23,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.39766"
+    },
+    {
+      "arxivId": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 180,
+          "url": "https://huggingface.co/papers/2612.41450"
+        }
+      ],
+      "attentionScore": 28.42,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41450"
     },
     {
       "arxivId": "2611.34923",
@@ -102,30 +135,16 @@
       "originalPaper": "https://arxiv.org/abs/2611.34923"
     },
     {
-      "arxivId": "2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 101,
-          "url": "https://huggingface.co/papers/2612.41450"
-        }
-      ],
-      "attentionScore": 25.05,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.41450"
-    },
-    {
       "arxivId": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 97,
+          "engagement": 142,
           "url": "https://huggingface.co/papers/2612.41291"
         }
       ],
-      "attentionScore": 24.85,
+      "attentionScore": 26.92,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.41291"
     },
@@ -135,11 +154,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 72,
+          "engagement": 77,
           "url": "https://huggingface.co/papers/2612.32186"
         }
       ],
-      "attentionScore": 23.49,
+      "attentionScore": 23.77,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.32186"
     },
@@ -149,11 +168,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 68,
+          "engagement": 70,
           "url": "https://huggingface.co/papers/2612.35112"
         }
       ],
-      "attentionScore": 23.25,
+      "attentionScore": 23.37,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.35112"
     },
@@ -172,6 +191,20 @@
       "originalPaper": "https://arxiv.org/abs/2612.32595"
     },
     {
+      "arxivId": "2612.35524",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 65,
+          "url": "https://huggingface.co/papers/2612.35524"
+        }
+      ],
+      "attentionScore": 23.06,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.35524"
+    },
+    {
       "arxivId": "2612.32044",
       "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
       "signals": [
@@ -186,32 +219,32 @@
       "originalPaper": "https://arxiv.org/abs/2612.32044"
     },
     {
+      "arxivId": "1507.05724",
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 63,
+          "url": "https://news.ycombinator.com/item?id=51054650"
+        }
+      ],
+      "attentionScore": 22.94,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/1507.05724"
+    },
+    {
       "arxivId": "2612.39625",
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 56,
+          "engagement": 58,
           "url": "https://huggingface.co/papers/2612.39625"
         }
       ],
-      "attentionScore": 22.48,
+      "attentionScore": 22.62,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.39625"
-    },
-    {
-      "arxivId": "2612.39353",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 47,
-          "url": "https://huggingface.co/papers/2612.39353"
-        }
-      ],
-      "attentionScore": 21.86,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.39353"
     },
     {
       "arxivId": "2612.36232",
@@ -219,13 +252,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 46,
+          "engagement": 53,
           "url": "https://huggingface.co/papers/2612.36232"
         }
       ],
-      "attentionScore": 21.78,
+      "attentionScore": 22.28,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.36232"
+    },
+    {
+      "arxivId": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 48,
+          "url": "https://huggingface.co/papers/2612.39353"
+        }
+      ],
+      "attentionScore": 21.93,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.39353"
     },
     {
       "arxivId": "2612.34004",
@@ -247,13 +294,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 36,
+          "engagement": 37,
           "url": "https://huggingface.co/papers/2612.39578"
         }
       ],
-      "attentionScore": 21.0,
+      "attentionScore": 21.08,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.39578"
+    },
+    {
+      "arxivId": "2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 34,
+          "url": "https://huggingface.co/papers/2612.41368"
+        }
+      ],
+      "attentionScore": 20.83,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41368"
     },
     {
       "arxivId": "2612.37032",
@@ -261,11 +322,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 33,
+          "engagement": 34,
           "url": "https://huggingface.co/papers/2612.37032"
         }
       ],
-      "attentionScore": 20.74,
+      "attentionScore": 20.83,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.37032"
     },
@@ -284,42 +345,32 @@
       "originalPaper": "https://arxiv.org/abs/2612.34691"
     },
     {
-      "arxivId": "2612.22767",
-      "title": "The Three-Body Problem Is Computationally Hard",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 4,
-          "url": "https://news.ycombinator.com/item?id=50979246"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 3,
-          "url": "https://news.ycombinator.com/item?id=50973373"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 4,
-          "url": "https://news.ycombinator.com/item?id=50964901"
-        }
-      ],
-      "attentionScore": 20.73,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.22767"
-    },
-    {
-      "arxivId": "2612.35524",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "arxivId": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 31,
-          "url": "https://huggingface.co/papers/2612.35524"
+          "engagement": 32,
+          "url": "https://huggingface.co/papers/2612.41443"
         }
       ],
-      "attentionScore": 20.57,
+      "attentionScore": 20.66,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.35524"
+      "originalPaper": "https://arxiv.org/abs/2612.41443"
+    },
+    {
+      "arxivId": "2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 32,
+          "url": "https://huggingface.co/papers/2612.38897"
+        }
+      ],
+      "attentionScore": 20.66,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.38897"
     },
     {
       "arxivId": "2612.38306",
@@ -336,34 +387,6 @@
       "originalPaper": "https://arxiv.org/abs/2612.38306"
     },
     {
-      "arxivId": "2612.41368",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 30,
-          "url": "https://huggingface.co/papers/2612.41368"
-        }
-      ],
-      "attentionScore": 20.48,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.41368"
-    },
-    {
-      "arxivId": "2612.38897",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.38897"
-        }
-      ],
-      "attentionScore": 20.39,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.38897"
-    },
-    {
       "arxivId": "2612.37522",
       "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
       "signals": [
@@ -378,18 +401,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.37522"
     },
     {
-      "arxivId": "2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "arxivId": "2612.38888",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
       "signals": [
         {
           "source": "huggingface",
           "engagement": 24,
-          "url": "https://huggingface.co/papers/2612.41443"
+          "url": "https://huggingface.co/papers/2612.38888"
         }
       ],
       "attentionScore": 19.9,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.41443"
+      "originalPaper": "https://arxiv.org/abs/2612.38888"
     },
     {
       "arxivId": "2612.39200",
@@ -404,20 +427,6 @@
       "attentionScore": 19.8,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.39200"
-    },
-    {
-      "arxivId": "2612.38888",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 22,
-          "url": "https://huggingface.co/papers/2612.38888"
-        }
-      ],
-      "attentionScore": 19.69,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.38888"
     },
     {
       "arxivId": "2612.38455",
@@ -446,20 +455,6 @@
       "attentionScore": 19.58,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.30987"
-    },
-    {
-      "arxivId": "2612.03914",
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 20,
-          "url": "https://news.ycombinator.com/item?id=51015097"
-        }
-      ],
-      "attentionScore": 19.47,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.03914"
     }
   ]
 }
