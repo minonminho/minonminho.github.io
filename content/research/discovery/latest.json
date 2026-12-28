@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:10:25.301864+00:00",
+  "generatedAt": "2026-12-28T00:20:00.694570+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -60,7 +60,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 59,
+          "engagement": 62,
           "url": "https://huggingface.co/papers/2612.31967"
         },
         {
@@ -69,9 +69,28 @@
           "url": "https://news.ycombinator.com/item?id=51047906"
         }
       ],
-      "attentionScore": 39.1,
+      "attentionScore": 39.29,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.31967"
+    },
+    {
+      "arxivId": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 49,
+          "url": "https://huggingface.co/papers/2612.39353"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 2,
+          "url": "https://news.ycombinator.com/item?id=51073707"
+        }
+      ],
+      "attentionScore": 38.41,
+      "communityCount": 2,
+      "originalPaper": "https://arxiv.org/abs/2612.39353"
     },
     {
       "arxivId": "2612.39025",
@@ -79,7 +98,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 12,
+          "engagement": 13,
           "url": "https://huggingface.co/papers/2612.39025"
         },
         {
@@ -88,7 +107,7 @@
           "url": "https://news.ycombinator.com/item?id=51064622"
         }
       ],
-      "attentionScore": 35.2,
+      "attentionScore": 35.34,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.39025"
     },
@@ -98,41 +117,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 232,
+          "engagement": 234,
           "url": "https://huggingface.co/papers/2612.39766"
         }
       ],
-      "attentionScore": 30.23,
+      "attentionScore": 30.3,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.39766"
-    },
-    {
-      "arxivId": "2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 180,
-          "url": "https://huggingface.co/papers/2612.41450"
-        }
-      ],
-      "attentionScore": 28.42,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.41450"
-    },
-    {
-      "arxivId": "2611.34923",
-      "title": "Mixture-of-Loops Transformer",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 171,
-          "url": "https://news.ycombinator.com/item?id=50982646"
-        }
-      ],
-      "attentionScore": 28.08,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2611.34923"
     },
     {
       "arxivId": "2612.41291",
@@ -140,13 +131,41 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 142,
+          "engagement": 229,
           "url": "https://huggingface.co/papers/2612.41291"
         }
       ],
-      "attentionScore": 26.92,
+      "attentionScore": 30.13,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+      "arxivId": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 186,
+          "url": "https://huggingface.co/papers/2612.41450"
+        }
+      ],
+      "attentionScore": 28.64,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41450"
+    },
+    {
+      "arxivId": "1507.05724",
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 89,
+          "url": "https://news.ycombinator.com/item?id=51054650"
+        }
+      ],
+      "attentionScore": 24.43,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/1507.05724"
     },
     {
       "arxivId": "2612.32186",
@@ -154,11 +173,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 77,
+          "engagement": 78,
           "url": "https://huggingface.co/papers/2612.32186"
         }
       ],
-      "attentionScore": 23.77,
+      "attentionScore": 23.83,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.32186"
     },
@@ -177,6 +196,20 @@
       "originalPaper": "https://arxiv.org/abs/2612.35112"
     },
     {
+      "arxivId": "2612.35524",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 68,
+          "url": "https://huggingface.co/papers/2612.35524"
+        }
+      ],
+      "attentionScore": 23.25,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.35524"
+    },
+    {
       "arxivId": "2612.32595",
       "title": "Making AI represent knowledge more accurately using less space",
       "signals": [
@@ -191,20 +224,6 @@
       "originalPaper": "https://arxiv.org/abs/2612.32595"
     },
     {
-      "arxivId": "2612.35524",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 65,
-          "url": "https://huggingface.co/papers/2612.35524"
-        }
-      ],
-      "attentionScore": 23.06,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.35524"
-    },
-    {
       "arxivId": "2612.32044",
       "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
       "signals": [
@@ -217,20 +236,6 @@
       "attentionScore": 23.06,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.32044"
-    },
-    {
-      "arxivId": "1507.05724",
-      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-      "signals": [
-        {
-          "source": "hackernews",
-          "engagement": 63,
-          "url": "https://news.ycombinator.com/item?id=51054650"
-        }
-      ],
-      "attentionScore": 22.94,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/1507.05724"
     },
     {
       "arxivId": "2612.39625",
@@ -252,27 +257,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 53,
+          "engagement": 54,
           "url": "https://huggingface.co/papers/2612.36232"
         }
       ],
-      "attentionScore": 22.28,
+      "attentionScore": 22.35,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.36232"
-    },
-    {
-      "arxivId": "2612.39353",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 48,
-          "url": "https://huggingface.co/papers/2612.39353"
-        }
-      ],
-      "attentionScore": 21.93,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.39353"
     },
     {
       "arxivId": "2612.34004",
@@ -301,6 +292,20 @@
       "attentionScore": 21.08,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.39578"
+    },
+    {
+      "arxivId": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 35,
+          "url": "https://huggingface.co/papers/2612.41443"
+        }
+      ],
+      "attentionScore": 20.92,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41443"
     },
     {
       "arxivId": "2612.41368",
@@ -343,20 +348,6 @@
       "attentionScore": 20.74,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.34691"
-    },
-    {
-      "arxivId": "2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 32,
-          "url": "https://huggingface.co/papers/2612.41443"
-        }
-      ],
-      "attentionScore": 20.66,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.41443"
     },
     {
       "arxivId": "2612.38897",
@@ -429,6 +420,20 @@
       "originalPaper": "https://arxiv.org/abs/2612.39200"
     },
     {
+      "arxivId": "2612.30987",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 22,
+          "url": "https://huggingface.co/papers/2612.30987"
+        }
+      ],
+      "attentionScore": 19.69,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.30987"
+    },
+    {
       "arxivId": "2612.38455",
       "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
       "signals": [
@@ -443,18 +448,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.38455"
     },
     {
-      "arxivId": "2612.30987",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "arxivId": "2612.40964",
+      "title": "MoRA-World: A World Robots Can Practice In",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 21,
-          "url": "https://huggingface.co/papers/2612.30987"
+          "engagement": 20,
+          "url": "https://huggingface.co/papers/2612.40964"
         }
       ],
-      "attentionScore": 19.58,
+      "attentionScore": 19.47,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.30987"
+      "originalPaper": "https://arxiv.org/abs/2612.40964"
     }
   ]
 }
