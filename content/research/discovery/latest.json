@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:20:00.694570+00:00",
+  "generatedAt": "2026-12-29T03:16:47.213238+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 56
+      "items": 53
     },
     "reddit": {
       "state": "unavailable",
@@ -22,7 +22,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 216,
+          "engagement": 225,
           "url": "https://huggingface.co/papers/2612.37536"
         },
         {
@@ -31,7 +31,7 @@
           "url": "https://news.ycombinator.com/item?id=51036927"
         }
       ],
-      "attentionScore": 45.7,
+      "attentionScore": 46.0,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.37536"
     },
@@ -60,7 +60,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 62,
+          "engagement": 63,
           "url": "https://huggingface.co/papers/2612.31967"
         },
         {
@@ -69,7 +69,7 @@
           "url": "https://news.ycombinator.com/item?id=51047906"
         }
       ],
-      "attentionScore": 39.29,
+      "attentionScore": 39.35,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.31967"
     },
@@ -112,32 +112,32 @@
       "originalPaper": "https://arxiv.org/abs/2612.39025"
     },
     {
-      "arxivId": "2612.39766",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 234,
-          "url": "https://huggingface.co/papers/2612.39766"
-        }
-      ],
-      "attentionScore": 30.3,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.39766"
-    },
-    {
       "arxivId": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 229,
+          "engagement": 241,
           "url": "https://huggingface.co/papers/2612.41291"
         }
       ],
-      "attentionScore": 30.13,
+      "attentionScore": 30.52,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+      "arxivId": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 237,
+          "url": "https://huggingface.co/papers/2612.39766"
+        }
+      ],
+      "attentionScore": 30.39,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.39766"
     },
     {
       "arxivId": "2612.41450",
@@ -145,13 +145,32 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 186,
+          "engagement": 193,
           "url": "https://huggingface.co/papers/2612.41450"
         }
       ],
-      "attentionScore": 28.64,
+      "attentionScore": 28.89,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.41450"
+    },
+    {
+      "arxivId": "2612.32252",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 161,
+          "url": "https://news.ycombinator.com/item?id=51080492"
+        },
+        {
+          "source": "hackernews",
+          "engagement": 1,
+          "url": "https://news.ycombinator.com/item?id=51030823"
+        }
+      ],
+      "attentionScore": 28.69,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.32252"
     },
     {
       "arxivId": "1507.05724",
@@ -159,13 +178,27 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 89,
+          "engagement": 92,
           "url": "https://news.ycombinator.com/item?id=51054650"
         }
       ],
-      "attentionScore": 24.43,
+      "attentionScore": 24.59,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/1507.05724"
+    },
+    {
+      "arxivId": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 86,
+          "url": "https://huggingface.co/papers/2612.41456"
+        }
+      ],
+      "attentionScore": 24.27,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41456"
     },
     {
       "arxivId": "2612.32186",
@@ -173,27 +206,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 78,
+          "engagement": 81,
           "url": "https://huggingface.co/papers/2612.32186"
         }
       ],
-      "attentionScore": 23.83,
+      "attentionScore": 24.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.32186"
-    },
-    {
-      "arxivId": "2612.35112",
-      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 70,
-          "url": "https://huggingface.co/papers/2612.35112"
-        }
-      ],
-      "attentionScore": 23.37,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.35112"
     },
     {
       "arxivId": "2612.35524",
@@ -201,11 +220,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 68,
+          "engagement": 70,
           "url": "https://huggingface.co/papers/2612.35524"
         }
       ],
-      "attentionScore": 23.25,
+      "attentionScore": 23.37,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.35524"
     },
@@ -243,11 +262,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 58,
+          "engagement": 60,
           "url": "https://huggingface.co/papers/2612.39625"
         }
       ],
-      "attentionScore": 22.62,
+      "attentionScore": 22.75,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.39625"
     },
@@ -264,6 +283,20 @@
       "attentionScore": 22.35,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.36232"
+    },
+    {
+      "arxivId": "2612.34357",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 53,
+          "url": "https://huggingface.co/papers/2612.34357"
+        }
+      ],
+      "attentionScore": 22.28,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.34357"
     },
     {
       "arxivId": "2612.34004",
@@ -299,11 +332,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 35,
+          "engagement": 36,
           "url": "https://huggingface.co/papers/2612.41443"
         }
       ],
-      "attentionScore": 20.92,
+      "attentionScore": 21.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.41443"
     },
@@ -336,30 +369,16 @@
       "originalPaper": "https://arxiv.org/abs/2612.37032"
     },
     {
-      "arxivId": "2612.34691",
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 33,
-          "url": "https://huggingface.co/papers/2612.34691"
-        }
-      ],
-      "attentionScore": 20.74,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.34691"
-    },
-    {
       "arxivId": "2612.38897",
       "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 32,
+          "engagement": 33,
           "url": "https://huggingface.co/papers/2612.38897"
         }
       ],
-      "attentionScore": 20.66,
+      "attentionScore": 20.74,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.38897"
     },
@@ -378,18 +397,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.38306"
     },
     {
-      "arxivId": "2612.37522",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "arxivId": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 29,
-          "url": "https://huggingface.co/papers/2612.37522"
+          "engagement": 30,
+          "url": "https://huggingface.co/papers/2612.37610"
         }
       ],
-      "attentionScore": 20.39,
+      "attentionScore": 20.48,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.37522"
+      "originalPaper": "https://arxiv.org/abs/2612.37610"
     },
     {
       "arxivId": "2612.38888",
@@ -397,11 +416,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 24,
+          "engagement": 25,
           "url": "https://huggingface.co/papers/2612.38888"
         }
       ],
-      "attentionScore": 19.9,
+      "attentionScore": 20.0,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.38888"
     },
@@ -420,30 +439,16 @@
       "originalPaper": "https://arxiv.org/abs/2612.39200"
     },
     {
-      "arxivId": "2612.30987",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 22,
-          "url": "https://huggingface.co/papers/2612.30987"
-        }
-      ],
-      "attentionScore": 19.69,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.30987"
-    },
-    {
       "arxivId": "2612.38455",
       "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 21,
+          "engagement": 22,
           "url": "https://huggingface.co/papers/2612.38455"
         }
       ],
-      "attentionScore": 19.58,
+      "attentionScore": 19.69,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.38455"
     },
@@ -453,11 +458,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 20,
+          "engagement": 21,
           "url": "https://huggingface.co/papers/2612.40964"
         }
       ],
-      "attentionScore": 19.47,
+      "attentionScore": 19.58,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.40964"
     }
