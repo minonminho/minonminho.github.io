@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:16:47.213238+00:00",
+  "generatedAt": "2026-12-30T01:41:26.515185+00:00",
   "method": "community signals only; editorial verification required",
   "sources": {
     "huggingface": {
@@ -8,7 +8,7 @@
     },
     "hackernews": {
       "state": "ok",
-      "items": 53
+      "items": 56
     },
     "reddit": {
       "state": "unavailable",
@@ -17,50 +17,12 @@
   },
   "candidates": [
     {
-      "arxivId": "2612.37536",
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 225,
-          "url": "https://huggingface.co/papers/2612.37536"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 1,
-          "url": "https://news.ycombinator.com/item?id=51036927"
-        }
-      ],
-      "attentionScore": 46.0,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.37536"
-    },
-    {
-      "arxivId": "2612.37079",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 91,
-          "url": "https://huggingface.co/papers/2612.37079"
-        },
-        {
-          "source": "hackernews",
-          "engagement": 1,
-          "url": "https://news.ycombinator.com/item?id=51036134"
-        }
-      ],
-      "attentionScore": 40.54,
-      "communityCount": 2,
-      "originalPaper": "https://arxiv.org/abs/2612.37079"
-    },
-    {
       "arxivId": "2612.31967",
       "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 63,
+          "engagement": 65,
           "url": "https://huggingface.co/papers/2612.31967"
         },
         {
@@ -69,7 +31,7 @@
           "url": "https://news.ycombinator.com/item?id=51047906"
         }
       ],
-      "attentionScore": 39.35,
+      "attentionScore": 39.48,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.31967"
     },
@@ -79,7 +41,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 49,
+          "engagement": 50,
           "url": "https://huggingface.co/papers/2612.39353"
         },
         {
@@ -88,7 +50,7 @@
           "url": "https://news.ycombinator.com/item?id=51073707"
         }
       ],
-      "attentionScore": 38.41,
+      "attentionScore": 38.49,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.39353"
     },
@@ -98,7 +60,7 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 13,
+          "engagement": 14,
           "url": "https://huggingface.co/papers/2612.39025"
         },
         {
@@ -107,7 +69,7 @@
           "url": "https://news.ycombinator.com/item?id=51064622"
         }
       ],
-      "attentionScore": 35.34,
+      "attentionScore": 35.47,
       "communityCount": 2,
       "originalPaper": "https://arxiv.org/abs/2612.39025"
     },
@@ -117,27 +79,13 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 241,
+          "engagement": 253,
           "url": "https://huggingface.co/papers/2612.41291"
         }
       ],
-      "attentionScore": 30.52,
+      "attentionScore": 30.81,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.41291"
-    },
-    {
-      "arxivId": "2612.39766",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 237,
-          "url": "https://huggingface.co/papers/2612.39766"
-        }
-      ],
-      "attentionScore": 30.39,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.39766"
     },
     {
       "arxivId": "2612.41450",
@@ -145,11 +93,11 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 193,
+          "engagement": 201,
           "url": "https://huggingface.co/papers/2612.41450"
         }
       ],
-      "attentionScore": 28.89,
+      "attentionScore": 29.18,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.41450"
     },
@@ -159,7 +107,7 @@
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 161,
+          "engagement": 167,
           "url": "https://news.ycombinator.com/item?id=51080492"
         },
         {
@@ -168,9 +116,23 @@
           "url": "https://news.ycombinator.com/item?id=51030823"
         }
       ],
-      "attentionScore": 28.69,
+      "attentionScore": 28.92,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.32252"
+    },
+    {
+      "arxivId": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 96,
+          "url": "https://huggingface.co/papers/2612.41456"
+        }
+      ],
+      "attentionScore": 24.8,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41456"
     },
     {
       "arxivId": "1507.05724",
@@ -187,30 +149,16 @@
       "originalPaper": "https://arxiv.org/abs/1507.05724"
     },
     {
-      "arxivId": "2612.41456",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 86,
-          "url": "https://huggingface.co/papers/2612.41456"
-        }
-      ],
-      "attentionScore": 24.27,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.41456"
-    },
-    {
       "arxivId": "2612.32186",
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 81,
+          "engagement": 85,
           "url": "https://huggingface.co/papers/2612.32186"
         }
       ],
-      "attentionScore": 24.0,
+      "attentionScore": 24.22,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.32186"
     },
@@ -220,69 +168,41 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 70,
+          "engagement": 75,
           "url": "https://huggingface.co/papers/2612.35524"
         }
       ],
-      "attentionScore": 23.37,
+      "attentionScore": 23.66,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.35524"
     },
     {
-      "arxivId": "2612.32595",
-      "title": "Making AI represent knowledge more accurately using less space",
+      "arxivId": "2609.16720",
+      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
       "signals": [
         {
           "source": "hackernews",
-          "engagement": 66,
-          "url": "https://news.ycombinator.com/item?id=51013783"
+          "engagement": 64,
+          "url": "https://news.ycombinator.com/item?id=51108037"
         }
       ],
-      "attentionScore": 23.12,
+      "attentionScore": 23.0,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.32595"
+      "originalPaper": "https://arxiv.org/abs/2609.16720"
     },
     {
-      "arxivId": "2612.32044",
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "arxivId": "2612.44721",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 65,
-          "url": "https://huggingface.co/papers/2612.32044"
+          "engagement": 63,
+          "url": "https://huggingface.co/papers/2612.44721"
         }
       ],
-      "attentionScore": 23.06,
+      "attentionScore": 22.94,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.32044"
-    },
-    {
-      "arxivId": "2612.39625",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 60,
-          "url": "https://huggingface.co/papers/2612.39625"
-        }
-      ],
-      "attentionScore": 22.75,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.39625"
-    },
-    {
-      "arxivId": "2612.36232",
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 54,
-          "url": "https://huggingface.co/papers/2612.36232"
-        }
-      ],
-      "attentionScore": 22.35,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.36232"
+      "originalPaper": "https://arxiv.org/abs/2612.44721"
     },
     {
       "arxivId": "2612.34357",
@@ -290,27 +210,27 @@
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 53,
+          "engagement": 60,
           "url": "https://huggingface.co/papers/2612.34357"
         }
       ],
-      "attentionScore": 22.28,
+      "attentionScore": 22.75,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.34357"
     },
     {
-      "arxivId": "2612.34004",
-      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "arxivId": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 39,
-          "url": "https://huggingface.co/papers/2612.34004"
+          "engagement": 38,
+          "url": "https://huggingface.co/papers/2612.41443"
         }
       ],
-      "attentionScore": 21.24,
+      "attentionScore": 21.16,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.34004"
+      "originalPaper": "https://arxiv.org/abs/2612.41443"
     },
     {
       "arxivId": "2612.39578",
@@ -327,20 +247,6 @@
       "originalPaper": "https://arxiv.org/abs/2612.39578"
     },
     {
-      "arxivId": "2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 36,
-          "url": "https://huggingface.co/papers/2612.41443"
-        }
-      ],
-      "attentionScore": 21.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.41443"
-    },
-    {
       "arxivId": "2612.41368",
       "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "signals": [
@@ -355,18 +261,18 @@
       "originalPaper": "https://arxiv.org/abs/2612.41368"
     },
     {
-      "arxivId": "2612.37032",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "arxivId": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 34,
-          "url": "https://huggingface.co/papers/2612.37032"
+          "engagement": 33,
+          "url": "https://huggingface.co/papers/2612.37610"
         }
       ],
-      "attentionScore": 20.83,
+      "attentionScore": 20.74,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.37032"
+      "originalPaper": "https://arxiv.org/abs/2612.37610"
     },
     {
       "arxivId": "2612.38897",
@@ -383,74 +289,32 @@
       "originalPaper": "https://arxiv.org/abs/2612.38897"
     },
     {
-      "arxivId": "2612.38306",
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "arxivId": "2612.45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 31,
-          "url": "https://huggingface.co/papers/2612.38306"
+          "engagement": 32,
+          "url": "https://huggingface.co/papers/2612.45387"
         }
       ],
-      "attentionScore": 20.57,
+      "attentionScore": 20.66,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.38306"
+      "originalPaper": "https://arxiv.org/abs/2612.45387"
     },
     {
-      "arxivId": "2612.37610",
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "arxivId": "2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
       "signals": [
         {
           "source": "huggingface",
-          "engagement": 30,
-          "url": "https://huggingface.co/papers/2612.37610"
+          "engagement": 27,
+          "url": "https://huggingface.co/papers/2612.42213"
         }
       ],
-      "attentionScore": 20.48,
+      "attentionScore": 20.2,
       "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.37610"
-    },
-    {
-      "arxivId": "2612.38888",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 25,
-          "url": "https://huggingface.co/papers/2612.38888"
-        }
-      ],
-      "attentionScore": 20.0,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.38888"
-    },
-    {
-      "arxivId": "2612.39200",
-      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 23,
-          "url": "https://huggingface.co/papers/2612.39200"
-        }
-      ],
-      "attentionScore": 19.8,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.39200"
-    },
-    {
-      "arxivId": "2612.38455",
-      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-      "signals": [
-        {
-          "source": "huggingface",
-          "engagement": 22,
-          "url": "https://huggingface.co/papers/2612.38455"
-        }
-      ],
-      "attentionScore": 19.69,
-      "communityCount": 1,
-      "originalPaper": "https://arxiv.org/abs/2612.38455"
+      "originalPaper": "https://arxiv.org/abs/2612.42213"
     },
     {
       "arxivId": "2612.40964",
@@ -465,6 +329,132 @@
       "attentionScore": 19.58,
       "communityCount": 1,
       "originalPaper": "https://arxiv.org/abs/2612.40964"
+    },
+    {
+      "arxivId": "2612.42665",
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 19,
+          "url": "https://huggingface.co/papers/2612.42665"
+        }
+      ],
+      "attentionScore": 19.36,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.42665"
+    },
+    {
+      "arxivId": "2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 19,
+          "url": "https://huggingface.co/papers/2612.41976"
+        }
+      ],
+      "attentionScore": 19.36,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41976"
+    },
+    {
+      "arxivId": "2612.45136",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 18,
+          "url": "https://huggingface.co/papers/2612.45136"
+        }
+      ],
+      "attentionScore": 19.24,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.45136"
+    },
+    {
+      "arxivId": "2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 18,
+          "url": "https://huggingface.co/papers/2612.37545"
+        }
+      ],
+      "attentionScore": 19.24,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.37545"
+    },
+    {
+      "arxivId": "2612.41334",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 18,
+          "url": "https://huggingface.co/papers/2612.41334"
+        }
+      ],
+      "attentionScore": 19.24,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41334"
+    },
+    {
+      "arxivId": "2612.39241",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 18,
+          "url": "https://huggingface.co/papers/2612.39241"
+        }
+      ],
+      "attentionScore": 19.24,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.39241"
+    },
+    {
+      "arxivId": "2606.12683",
+      "title": "Google DeepMind: From AGI to ASI",
+      "signals": [
+        {
+          "source": "hackernews",
+          "engagement": 18,
+          "url": "https://news.ycombinator.com/item?id=51074359"
+        }
+      ],
+      "attentionScore": 19.24,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2606.12683"
+    },
+    {
+      "arxivId": "2612.41441",
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 17,
+          "url": "https://huggingface.co/papers/2612.41441"
+        }
+      ],
+      "attentionScore": 19.12,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.41441"
+    },
+    {
+      "arxivId": "2612.27098",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "signals": [
+        {
+          "source": "huggingface",
+          "engagement": 16,
+          "url": "https://huggingface.co/papers/2612.27098"
+        }
+      ],
+      "attentionScore": 19.0,
+      "communityCount": 1,
+      "originalPaper": "https://arxiv.org/abs/2612.27098"
     }
   ]
 }
